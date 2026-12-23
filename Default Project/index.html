@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Positivitijd selecteert positieve verhalen van vertrouwde nieuwsmedia en linkt je direct naar het originele artikel.">
+  <meta name="theme-color" content="#FAF6EE">
+  <title>Positivitijd — positief nieuws van vertrouwde bronnen</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23173F35'/%3E%3Ccircle cx='20' cy='20' r='7' fill='%23F2BE5C'/%3E%3Cg stroke='%23F2BE5C' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M20 7v3M20 30v3M7 20h3M30 20h3M10.8 10.8l2.1 2.1M27.1 27.1l2.1 2.1M29.2 10.8l-2.1 2.1M12.9 27.1l-2.1 2.1'/%3E%3C/g%3E%3C/svg%3E">
+</head>
+<body id="top">
+  <a class="skip-link" href="#verhalen">Direct naar de verhalen</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Positivitijd — terug naar boven">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" focusable="false">
+            <circle cx="20" cy="20" r="7.5" fill="currentColor"/>
+            <g stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none">
+              <path d="M20 4v4"/>
+              <path d="M20 32v4"/>
+              <path d="M4 20h4"/>
+              <path d="M32 20h4"/>
+              <path d="M8.7 8.7l2.8 2.8"/>
+              <path d="M28.5 28.5l2.8 2.8"/>
+              <path d="M31.3 8.7l-2.8 2.8"/>
+              <path d="M11.5 28.5l-2.8 2.8"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Positivitijd</span>
+          <span class="brand-tagline">goed nieuws, elke dag</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hoofdnavigatie">
+        <a class="nav-link" href="#verhalen">Verhalen <span class="nav-count" data-total-count>14</span></a>
+        <a class="nav-link" href="#bronnen">Bronnen</a>
+        <span class="header-separator" aria-hidden="true"></span>
+        <time class="header-date" datetime="2026-12-23" data-updated-date>23 december 2026</time>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Verhalen -->
+    <section class="stories-section" id="verhalen" aria-labelledby="verhalen-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <p class="eyebrow">De selectie</p>
+            <h2 id="verhalen-title">Verhalen om vandaag te lezen</h2>
+          </div>
+          <p class="section-head-lead">
+            Filter op onderwerp, zoek op trefwoord en lees verder bij de bron.
+          </p>
+        </div>
+
+        <div class="toolbar" role="search" aria-label="Verhalen filteren en doorzoeken">
+          <div class="toolbar-row">
+            <div class="search-field">
+              <label class="sr-only" for="search-input">Zoek in verhalen</label>
+              <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+                <circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M13.2 13.2L17 17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+              <input
+                id="search-input"
+                class="search-input"
+                type="search"
+                name="q"
+                placeholder="Zoek op onderwerp, bron of trefwoord…"
+                autocomplete="off"
+                spellcheck="false"
+              >
+              <button class="search-clear" id="clear-search" type="button" aria-label="Zoekopdracht wissen" hidden>
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </div>
+
+            <label class="sort-field" for="sort-select">
+              <span class="sort-label">Sorteer</span>
+              <span class="select-wrap">
+                <select id="sort-select" class="sort-select">
+                  <option value="newest">Nieuwste eerst</option>
+                  <option value="oldest">Oudste eerst</option>
+                </select>
+                <svg class="select-chevron" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path d="M3.5 6l4.5 4.5L12.5 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </label>
+          </div>
+
+          <div class="filter-row">
+            <div class="filter-chips" id="category-filters" role="group" aria-label="Filter op categorie"></div>
+          </div>
+        </div>
+
+        <div class="results-bar">
+          <div class="results-info">
+            <p class="result-count" id="result-count" role="status" aria-live="polite">14 verhalen in de selectie</p>
+            <button class="reset-link" id="reset-filters" type="button" hidden>
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                <path d="M3 4l10 8M13 4L3 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              Filters wissen
+            </button>
+          </div>
+
+          <button class="surprise-btn" id="surprise-btn" type="button" title="Breng me naar een willekeurig verhaal">
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path d="M3 5.5h2.7c1.2 0 2.3.6 3 1.6l2.6 3.8c.7 1 1.8 1.6 3 1.6H17M14 3l3.2 2.5L14 8M3 13.5h2.7c1.2 0 2.3-.6 3-1.6l.8-1.2M11.5 8.2l.8-.1c.7-1 1.8-1.6 3-1.6H17M14 11l3.2 2.5L14 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Verras me
+          </button>
+        </div>
+
+        <div class="story-grid" id="story-grid"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-art" aria-hidden="true">
+            <svg viewBox="0 0 64 64" focusable="false">
+              <circle cx="32" cy="32" r="27" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="5 6" stroke-linecap="round"/>
+              <circle cx="32" cy="32" r="11" fill="currentColor" opacity=".22"/>
+              <path d="M32 12v7M32 45v7M12 32h7M45 32h7" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Geen verhalen gevonden</h3>
+          <p>Probeer een andere zoekterm of kies een andere categorie. Er blijft vast iets moois over.</p>
+          <button class="btn btn-primary btn-small" id="reset-empty" type="button">Toon alle verhalen</button>
+        </div>
+
+        <p class="sr-only" id="surprise-status" role="status" aria-live="polite"></p>
+
+        <noscript>
+          <p class="noscript-note">Schakel JavaScript in om de verhalen, filters en zoekfunctie te zien.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- Bronnen -->
+    <section class="trust-section" id="bronnen" aria-labelledby="bronnen-title">
+      <div class="container">
+        <div class="trust-panel">
+          <div class="trust-copy">
+            <p class="eyebrow eyebrow--light">Over de selectie</p>
+            <h2 id="bronnen-title">Goed nieuws, van bronnen die je kent.</h2>
+            <p class="trust-lead">
+              We verzinnen niets bij en schrijven geen eigen nieuws. Elk verhaal komt van een gevestigde nieuwsorganisatie. Wij selecteren, vatten kort samen en sturen je met één klik naar het originele artikel.
+            </p>
+
+            <ul class="trust-points">
+              <li>
+                <span class="point-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" focusable="false">
+                    <path d="M4 10.5l3.7 3.7L16 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Elke dag een zorgvuldige selectie</strong>
+                  <span>Een korte, verzorgde lijst met verhalen die vandaag het lezen waard zijn.</span>
+                </div>
+              </li>
+              <li>
+                <span class="point-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" focusable="false">
+                    <path d="M8.2 11.8l3.6-3.6M6.4 8.8L5 10.2a3.1 3.1 0 004.4 4.4l1.4-1.4M13.6 11.2L15 9.8A3.1 3.1 0 0010.6 5.4L9.2 6.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Altijd naar het origineel</strong>
+                  <span>Koppen en artikelen blijven eigendom van de nieuwsmedia. Sommige stukken staan (deels) achter een betaalmuur.</span>
+                </div>
+              </li>
+            </ul>
+
+            <p class="updated-note">
+              <span class="updated-dot" aria-hidden="true"></span>
+              Laatst bijgewerkt op <span data-updated-date>23 december 2026</span>
+            </p>
+          </div>
+
+          <div class="source-panel">
+            <p class="source-panel-title">Deze editie put uit</p>
+            <ul class="source-list" id="source-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand brand--footer" href="#top" aria-label="Positivitijd — terug naar boven">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" focusable="false">
+            <circle cx="20" cy="20" r="7.5" fill="currentColor"/>
+            <g stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none">
+              <path d="M20 4v4"/>
+              <path d="M20 32v4"/>
+              <path d="M4 20h4"/>
+              <path d="M32 20h4"/>
+              <path d="M8.7 8.7l2.8 2.8"/>
+              <path d="M28.5 28.5l2.8 2.8"/>
+              <path d="M31.3 8.7l-2.8 2.8"/>
+              <path d="M11.5 28.5l-2.8 2.8"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Positivitijd</span>
+          <span class="brand-tagline">goed nieuws, elke dag</span>
+        </span>
+      </a>
+
+      <p class="footer-note">
+        Positief nieuws, elke dag. Koppen, artikelen en merken zijn eigendom van de genoemde nieuwsmedia.
+      </p>
+
+      <a class="back-top" href="#top">
+        Naar boven
+        <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+          <path d="M10 16V4M5.5 8.5L10 4l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

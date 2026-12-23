@@ -1,0 +1,19 @@
+{
+  "name": "positivitijd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Positivitijd — positief nieuws van vertrouwde Nederlandse nieuwsmedia, met dagelijkse automatische selectie.",
+  "type": "module",
+  "scripts": {
+    "update": "node scripts/update-news.mjs",
+    "update:dry": "node scripts/update-news.mjs --dry-run",
+    "build": "node scripts/build-site.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1"
+  }
+}

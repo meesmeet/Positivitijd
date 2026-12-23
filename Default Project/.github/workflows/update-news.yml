@@ -1,0 +1,60 @@
+name: Dagelijkse nieuwsupdate
+
+on:
+  schedule:
+    # 04:30 UTC = 05:30 (wintertijd) of 06:30 (zomertijd) in Nederland.
+    # GitHub Actions kan enkele minuten later starten op drukke momenten.
+    - cron: "30 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dagelijkse-nieuwsupdate
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Nieuws ophalen en publiceren
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Repository uitchecken
+        uses: actions/checkout@v4
+
+      - name: Node.js instellen
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Afhankelijkheden installeren
+        run: npm ci
+
+      - name: Tests uitvoeren
+        run: npm test
+
+      - name: Verhalen selecteren en data.js bijwerken
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          MAX_ARTICLES: ${{ vars.MAX_ARTICLES }}
+          MIN_ARTICLES: ${{ vars.MIN_ARTICLES }}
+          MAX_AGE_HOURS: ${{ vars.MAX_AGE_HOURS }}
+          HISTORY_DAYS: ${{ vars.HISTORY_DAYS }}
+          MAX_PER_SOURCE: ${{ vars.MAX_PER_SOURCE }}
+        run: node scripts/update-news.mjs
+
+      - name: Wijzigingen terugzetten in de repository
+        run: |
+          if git diff --quiet -- data.js automation/history.json; then
+            echo "Geen wijzigingen: de selectie is gelijk gebleven."
+            exit 0
+          fi
+          git config user.name "positivitijd-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.js automation/history.json
+          git commit -m "Nieuwsupdate $(TZ=Europe/Amsterdam date +%Y-%m-%d)"
+          git push
