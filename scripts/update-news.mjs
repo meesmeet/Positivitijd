@@ -111,6 +111,25 @@ export const SOURCES = [
     hosts: ["ad.nl", "www.ad.nl"],
     feeds: ["https://www.ad.nl/rss.xml"],
     maxItems: 35
+  },
+  {
+    key: "nu",
+    name: "NU.nl",
+    monogram: "N",
+    type: "Nieuwswebsite",
+    url: "https://www.nu.nl",
+    hosts: ["nu.nl", "www.nu.nl"],
+    feeds: [
+      "https://www.nu.nl/rss/Algemeen",
+      "https://www.nu.nl/rss/Binnenland",
+      "https://www.nu.nl/rss/Buitenland",
+      "https://www.nu.nl/rss/Economie",
+      "https://www.nu.nl/rss/Tech",
+      "https://www.nu.nl/rss/Entertainment",
+      "https://www.nu.nl/rss/Sport",
+      "https://www.nu.nl/rss/Opmerkelijk"
+    ],
+    maxItems: 45
   }
 ];
 

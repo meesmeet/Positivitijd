@@ -60,6 +60,12 @@ const FEED_SPECS = {
     host: "www.ad.nl",
     path: (index) => `/binnenland/goed-verhaal-${index + 1}~a100000${index}/`,
     hasDescription: true
+  },
+  nu: {
+    name: "NU.nl",
+    host: "www.nu.nl",
+    path: (index) => `/binnenland/${4001 + index}/goed-verhaal-${index + 1}.html`,
+    hasDescription: true
   }
 };
 

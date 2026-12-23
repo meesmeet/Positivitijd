@@ -2,7 +2,7 @@
 
 Positivitijd is een lichtgewicht, statische website met een dagelijks
 vernieuwde selectie positieve verhalen van vertrouwde Nederlandse nieuwsmedia:
-NOS, Trouw, de Volkskrant, RTL Nieuws, NRC en AD. Je scant de koppen en korte
+NOS, Trouw, de Volkskrant, RTL Nieuws, NRC, AD en NU.nl. Je scant de koppen en korte
 samenvattingen en klikt in één keer door naar het originele artikel.
 
 De site draait volledig in de browser: geen framework, geen database en geen
@@ -52,9 +52,11 @@ internet valt de pagina terug op systeemfonts.
 
 1. GitHub Actions start elke dag om 04:30 UTC (05:30 in de winter, 06:30 in de
    zomertijd). GitHub kan de start op drukke momenten enkele minuten uitstellen.
-2. `scripts/update-news.mjs` haalt de publieke RSS-feeds van de zes bronnen op:
-   6 NOS-feeds (algemeen, binnenland, buitenland, economie, tech, opmerkelijk)
-   en 1 feed per overige bron. Alleen feeds van de afgelopen 48 uur blijven over.
+2. `scripts/update-news.mjs` haalt de publieke RSS-feeds van de zeven bronnen op:
+   6 NOS-feeds (algemeen, binnenland, buitenland, economie, tech, opmerkelijk),
+   8 NU.nl-feeds (algemeen, binnenland, buitenland, economie, tech,
+   entertainment, sport, opmerkelijk) en 1 feed per overige bron. Alleen feeds
+   van de afgelopen 48 uur blijven over.
 3. Liveblogs, nieuwsuitzendingen, video's, podcasts, opinie, recensies en
    serviceartikelen worden overgeslagen. Verhalen die de afgelopen 8 dagen al
    zijn gekozen, worden vermeden. Dezelfde kop uit meerdere bronnen telt één keer.

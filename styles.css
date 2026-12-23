@@ -952,6 +952,10 @@ button {
   background: #b93131;
 }
 
+.source-mark[data-source="nu"] {
+  background: #d81f26;
+}
+
 .source-text {
   display: flex;
   flex-direction: column;
