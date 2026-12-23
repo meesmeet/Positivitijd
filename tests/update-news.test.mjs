@@ -16,6 +16,7 @@ import {
   normalizeUrl,
   parseAiSelection,
   parseFeed,
+  requestAiText,
   resolveAiConfig,
   runUpdate
 } from "../scripts/update-news.mjs";
@@ -292,6 +293,42 @@ test("AI-configuratie kiest een provider en weigert een ontbrekende sleutel", ()
     () => resolveAiConfig({ AI_API_KEY: "x", AI_PROVIDER: "onbekend" }),
     /Onbekende AI_PROVIDER/
   );
+});
+
+test("requestAiText gebruikt de Gemini generateContent-API met het gekozen model", async () => {
+  let capturedPath = "";
+  let capturedBody = null;
+  const server = await startServer(async (request, response) => {
+    capturedPath = request.url;
+    capturedBody = JSON.parse(await readBody(request));
+    response.writeHead(200, { "content-type": "application/json" });
+    response.end(
+      JSON.stringify({
+        candidates: [{ content: { parts: [{ text: '{"articles":[{"id":"c1"}]}' }] } }]
+      })
+    );
+  });
+
+  try {
+    const text = await requestAiText(
+      {
+        provider: "gemini",
+        apiKey: "gem-sleutel",
+        model: "gemini-3.8-flash",
+        baseUrl: server.url
+      },
+      { system: "Systeemopdracht", user: "Gebruikersopdracht" }
+    );
+
+    assert.equal(text, '{"articles":[{"id":"c1"}]}');
+    assert.equal(capturedPath, "/models/gemini-3.8-flash:generateContent?key=gem-sleutel");
+    assert.deepEqual(capturedBody.system_instruction, { parts: [{ text: "Systeemopdracht" }] });
+    assert.deepEqual(capturedBody.contents, [{ role: "user", parts: [{ text: "Gebruikersopdracht" }] }]);
+    assert.equal(capturedBody.generationConfig.responseMimeType, "application/json");
+    assert.equal(capturedBody.generationConfig.maxOutputTokens, 16384);
+  } finally {
+    await server.close();
+  }
 });
 
 test("buildUserPrompt noemt het ingestelde terugkijkvenster", () => {
