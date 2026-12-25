@@ -2,14 +2,14 @@
  * Positivitijd — gecureerde data
  * ----------------------------------------------------------------------------
  * Dit bestand wordt automatisch bijgewerkt door scripts/update-news.mjs.
- * Laatste update: 24 december 2026.
+ * Laatste update: 25 december 2026.
  * Handmatig aanpassen kan ook; zie README.md.
  */
 
 window.NEWS_META = {
-  "updatedAt": "2026-12-24",
-  "updatedAtIso": "2026-12-24T11:52:13.952Z",
-  "articleCount": 9
+  "updatedAt": "2026-12-25",
+  "updatedAtIso": "2026-12-25T11:44:33.856Z",
+  "articleCount": 10
 };
 
 window.NEWS_SOURCES = [
@@ -66,139 +66,157 @@ window.NEWS_SOURCES = [
 
 window.NEWS_ARTICLES = [
   {
-    "id": "met-catherine-pollard-krijgt-de-vn-voor-het-eerst-in-81-jaar",
-    "title": "Met Catherine Pollard krijgt de VN voor het eerst in 81 jaar een vrouw aan het roer",
-    "url": "https://nos.nl/artikel/2645231-met-catherine-pollard-krijgt-de-vn-voor-het-eerst-in-81-jaar-een-vrouw-aan-het-roer",
+    "id": "zeldzame-papegaaien-overleven-smokkel-schiphol-meeste-eieren",
+    "title": "Zeldzame papegaaien overleven smokkel Schiphol, meeste eieren uitgekomen",
+    "url": "https://nos.nl/artikel/2645317-zeldzame-papegaaien-overleven-smokkel-schiphol-meeste-eieren-uitgekomen",
     "source": "nos",
-    "date": "2026-12-24",
-    "category": "Wereld",
-    "summary": "Catherine Pollard treedt vanaf 1 januari aan als waarnemend secretaris-generaal van de Verenigde Naties. Ze is de allereerste vrouw die de leiding krijgt over de 81-jarige organisatie.",
+    "date": "2026-12-25",
+    "category": "Dieren",
+    "summary": "Van de 257 beschermde papegaaieneieren die de douane op Schiphol bij reizigers aantrof, zijn er 232 succesvol uitgekomen. Volgens de NVWA maken de zeldzame jonge vogels het goed.",
     "keywords": [
-      "Catherine Pollard",
-      "Verenigde Naties",
-      "secretaris-generaal",
-      "VN"
+      "papegaaien",
+      "Schiphol",
+      "NVWA",
+      "smokkel",
+      "eieren"
     ]
   },
   {
-    "id": "iedereen-zag-op-olympisch-podium-de-broederliefde-bij-jens-en",
-    "title": "Iedereen zag op olympisch podium de broederliefde bij Jens en Melle van 't Wout",
-    "url": "https://www.nu.nl/schaatsen/6419343/iedereen-zag-op-olympisch-podium-de-broederliefde-bij-jens-en-melle-van-t-wout.html",
-    "source": "nu",
-    "date": "2026-12-24",
-    "category": "Sport",
-    "summary": "Shorttrackers Jens en Melle van 't Wout kijken terug op een bijzonder jaar waarin ze samen op het olympisch podium stonden. De broers noemen 2026 het mooiste jaar uit hun leven.",
-    "keywords": [
-      "Jens van 't Wout",
-      "Melle van 't Wout",
-      "shorttrack",
-      "Olympische Spelen"
-    ]
-  },
-  {
-    "id": "grootste-supermaan-sinds-2018-voor-het-eerst-in-100-jaar-met",
-    "title": "Grootste supermaan sinds 2018, voor het eerst in 100 jaar met kerst",
-    "url": "https://nos.nl/artikel/2645194-grootste-supermaan-sinds-2018-voor-het-eerst-in-100-jaar-met-kerst",
-    "source": "nos",
-    "date": "2026-12-24",
-    "category": "Natuur & klimaat",
-    "summary": "Rond kerst was de grootste supermaan sinds 2018 aan de hemel te zien. Doordat de volle maan dichter bij de aarde staat dan gebruikelijk, oogt het hemellichaam groter en feller.",
-    "keywords": [
-      "supermaan",
-      "volle maan",
-      "sterrenkunde",
-      "kerst"
-    ]
-  },
-  {
-    "id": "ziekenhuizen-amsterdam-en-groningen-sluiten-alsnog-akkoord-met",
-    "title": "Ziekenhuizen Amsterdam en Groningen sluiten alsnog akkoord met zorgverzekeraars",
-    "url": "https://nos.nl/artikel/2645179-ziekenhuizen-amsterdam-en-groningen-sluiten-alsnog-akkoord-met-zorgverzekeraars",
-    "source": "nos",
-    "date": "2026-12-23",
-    "category": "Gezondheid & wetenschap",
-    "summary": "Het UMC Groningen en het Amsterdam UMC hebben vlak voor de feestdagen alsnog een overeenkomst bereikt met respectievelijk Menzis en Zilveren Kruis. Daarmee is de vergoeding van medische behandelingen veiliggesteld.",
-    "keywords": [
-      "ziekenhuizen",
-      "zorgverzekeraars",
-      "UMC Groningen",
-      "Amsterdam UMC"
-    ]
-  },
-  {
-    "id": "abdelilah-betar-helpt-stadsgenoten-uit-den-haag-aan-gratis",
-    "title": "Abdelilah Betar helpt stadsgenoten uit Den Haag aan gratis gordijnen tijdens de winterdagen",
-    "url": "https://www.trouw.nl/binnenland/abdelilah-betar-helpt-stadsgenoten-uit-den-haag-aan-gratis-gordijnen-tijdens-de-winterdagen~bdce7e72/",
+    "id": "het-zeemanshuis-geeft-zeelieden-tijdens-de-kerstdagen-a-home",
+    "title": "Het Zeemanshuis geeft zeelieden tijdens de kerstdagen ‘a home away from home’",
+    "url": "https://www.trouw.nl/verdieping/het-zeemanshuis-in-de-eemshaven-geeft-zeelieden-tijdens-de-kerstdagen-a-home-away-from-home~b2ff5f4a/",
     "source": "trouw",
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "category": "Samenleving",
-    "summary": "Volgens Trouw deelt Abdelilah Betar in Den Haag tijdens de koude winterdagen gratis gordijnen uit aan stadsgenoten.",
+    "summary": "Volgens dagblad Trouw biedt het Zeemanshuis zeelieden tijdens de kerstdagen een vertrouwd onderkomen ver van huis.",
     "keywords": [
-      "Abdelilah Betar",
-      "Den Haag",
-      "winter",
-      "hulpactie"
+      "Zeemanshuis",
+      "zeelieden",
+      "kerstdagen",
+      "haven"
     ]
   },
   {
-    "id": "glazen-huis-dj-s-met-tussenstand-van-12-miljoen-euro-nog-op",
-    "title": "Glazen Huis-dj's met tussenstand van 12 miljoen euro nog op koers voor record",
-    "url": "https://www.nu.nl/media/6420847/glazen-huis-djs-met-tussenstand-van-12-miljoen-euro-nog-op-koers-voor-record.html",
-    "source": "nu",
-    "date": "2026-12-23",
+    "id": "hoe-een-krantenverhaal-het-leven-van-een-poolse-arbeidsmigrant",
+    "title": "Hoe een krantenverhaal het leven van een Poolse arbeidsmigrant veranderde: ‘Het voelt alsof ik de loterij heb gewonnen’",
+    "url": "https://www.ad.nl/binnenland/hoe-een-krantenverhaal-het-leven-van-een-poolse-arbeidsmigrant-veranderde-het-voelt-alsof-ik-de-loterij-heb-gewonnen~a0c82861/",
+    "source": "ad",
+    "date": "2026-12-25",
     "category": "Samenleving",
-    "summary": "De 3FM-dj's in het Glazen Huis in Arnhem hebben tot en met woensdagavond al meer dan 12 miljoen euro ingezameld. Daarmee ligt de benefietactie Serious Request op koers voor het record van vorig jaar.",
+    "summary": "Het leven van de 49-jarige dakloze arbeidsmigrant Adrian veranderde ingrijpend na een krantenartikel over zijn situatie. De Poolse man woonde in een caravan langs de weg en voelt zich na de hulp als een winnaar.",
+    "keywords": [
+      "arbeidsmigrant",
+      "dakloosheid",
+      "krantenverhaal",
+      "hulpverlening"
+    ]
+  },
+  {
+    "id": "jess-12-uit-engeland-vindt-mammoettand-van-700-000-jaar-oud",
+    "title": "Jess (12) uit Engeland vindt mammoettand van 700.000 jaar oud",
+    "url": "https://www.ad.nl/buitenland/jess-12-uit-engeland-vindt-mammoettand-van-700-000-jaar-oud~a8954b4d/",
+    "source": "ad",
+    "date": "2026-12-25",
+    "category": "Gezondheid & wetenschap",
+    "summary": "Tijdens een strandwandeling in Engeland stuitte de twaalfjarige Jess op een bijzonder fossiel. Het bleek te gaan om een zevenhonderdduizend jaar oude tand van een steppemammoet.",
+    "keywords": [
+      "fossiel",
+      "mammoettand",
+      "steppemammoet",
+      "Engeland",
+      "strandvondst"
+    ]
+  },
+  {
+    "id": "serious-request-haalt-recordbedrag-van-18-6-miljoen-euro-op",
+    "title": "Serious Request haalt recordbedrag van 18,6 miljoen euro op voor kinderen met brandwonden",
+    "url": "https://www.nrc.nl/nieuws/2026/12/24/serious-request-haalt-recordbedrag-van-186-miljoen-euro-op-voor-kinderen-met-brandwonden-a4944589",
+    "source": "nrc",
+    "date": "2026-12-24",
+    "category": "Samenleving",
+    "summary": "De benefietactie Serious Request heeft in Arnhem een recordbedrag van ruim 18,6 miljoen euro opgehaald. Het ingezamelde geld wordt gebruikt voor een nieuw brandwondencentrum voor kinderen.",
     "keywords": [
       "Serious Request",
       "Glazen Huis",
-      "3FM",
+      "Brandwonden Stichting",
       "Arnhem",
       "goed doel"
     ]
   },
   {
-    "id": "hongkongse-darter-leung-schrijft-geschiedenis-door-derde-ronde",
-    "title": "Hongkongse darter Leung schrijft geschiedenis door derde ronde WK te halen",
-    "url": "https://www.nu.nl/sport-overig/6420840/hongkongse-darter-leung-schrijft-geschiedenis-door-derde-ronde-wk-te-halen.html",
+    "id": "nasa-doet-mee-aan-kerstgedachte-met-foto-van",
+    "title": "NASA doet mee aan kerstgedachte met foto van 'kerstboomsterrenstelsel'",
+    "url": "https://www.nu.nl/wetenschap/6420946/nasa-doet-mee-aan-kerstgedachte-met-foto-van-kerstboomsterrenstelsel.html",
     "source": "nu",
-    "date": "2026-12-23",
-    "category": "Sport",
-    "summary": "Darter Leung Man Lok heeft op het wereldkampioenschap darts gestunt door Luke Woodhouse uit te schakelen. De 27-jarige speler uit Hongkong is pas de derde Aziaat ooit die de derde ronde bereikt.",
+    "date": "2026-12-24",
+    "category": "Gezondheid & wetenschap",
+    "summary": "De Amerikaanse ruimtevaartorganisatie NASA deelde op kerstavond beelden van een opvallend sterrencluster. De groep sterren staat op zo'n 2.500 lichtjaar van de aarde en heeft veel weg van een verlichte kerstboom.",
     "keywords": [
-      "Leung Man Lok",
-      "WK darts",
-      "Hongkong",
-      "Luke Woodhouse"
+      "NASA",
+      "ruimtevaart",
+      "sterrencluster",
+      "astronomie"
     ]
   },
   {
-    "id": "dreigend-faillissement-zeehondenopvang-wec-afgewend-deel",
-    "title": "Dreigend faillissement zeehondenopvang WEC afgewend, deel schulden kwijtgescholden",
-    "url": "https://www.volkskrant.nl/binnenland/dreigend-faillissement-zeehondenopvang-wec-afgewend-deel-schulden-kwijtgescholden~bed0ac6d/",
-    "source": "volkskrant",
-    "date": "2026-12-23",
+    "id": "vogelaars-in-de-ban-van-zeldzame-vogel-in-breukelen-daar-moet",
+    "title": "Vogelaars in de ban van zeldzame vogel in Breukelen: 'Daar móét ik heen'",
+    "url": "https://nos.nl/artikel/2645273-vogelaars-in-de-ban-van-zeldzame-vogel-in-breukelen-daar-moet-ik-heen",
+    "source": "nos",
+    "date": "2026-12-24",
     "category": "Dieren",
-    "summary": "Volgens de Volkskrant is een dreigend faillissement voor zeehondenopvang WEC afgewend nadat een deel van de openstaande schulden werd kwijtgescholden.",
+    "summary": "Vogelliefhebbers reizen massaal naar Breukelen om een zeer zeldzame maskergors te observeren. Het is pas de elfde keer dat deze vogel in Nederland is vastgelegd.",
     "keywords": [
-      "zeehondenopvang",
-      "WEC",
-      "zeehonden",
-      "faillissement"
+      "maskergors",
+      "vogelaars",
+      "Breukelen",
+      "biodiversiteit"
     ]
   },
   {
-    "id": "als-de-wereld-op-zijn-kop-staat-doen-sociale-connecties-ertoe",
-    "title": "Als de wereld op zijn kop staat, doen sociale connecties ertoe",
-    "url": "https://www.nrc.nl/nieuws/2026/12/23/als-de-wereld-op-zijn-kop-staat-doen-sociale-connecties-ertoe-a4944372",
+    "id": "toyota-produceert-in-2027-voor-het-eerst-meer-hybride-auto-s",
+    "title": "Toyota produceert in 2027 voor het eerst meer hybride auto's dan benzinewagens",
+    "url": "https://www.nu.nl/economie/6420929/toyota-produceert-in-2027-voor-het-eerst-meer-hybride-autos-dan-benzinewagens.html",
+    "source": "nu",
+    "date": "2026-12-24",
+    "category": "Natuur & klimaat",
+    "summary": "Autofabrikant Toyota verwacht in 2027 voor de eerste keer meer hybride wagens dan benzineauto's te bouwen. Van de tien miljoen geplande voertuigen zal ruim de helft over een hybride motor beschikken.",
+    "keywords": [
+      "Toyota",
+      "hybride auto's",
+      "autobranche",
+      "verduurzaming"
+    ]
+  },
+  {
+    "id": "nieuw-advies-over-vitamine-k-drie-keer-hoge-dosis-voor",
+    "title": "Nieuw advies over vitamine K: drie keer hoge dosis voor pasgeborenen",
+    "url": "https://nos.nl/artikel/2645213-nieuw-advies-over-vitamine-k-drie-keer-hoge-dosis-voor-pasgeborenen",
+    "source": "nos",
+    "date": "2026-12-24",
+    "category": "Gezondheid & wetenschap",
+    "summary": "Artsen en verloskundigen adviseren om baby's na de geboorte driemaal een hoge dosis vitamine K via druppels te geven. Het voorstel aan het ministerie moet ernstige en zeldzame bloedingen bij pasgeborenen voorkomen.",
+    "keywords": [
+      "vitamine K",
+      "pasgeborenen",
+      "baby's",
+      "kinderartsen",
+      "gezondheidszorg"
+    ]
+  },
+  {
+    "id": "antoinette-rijpma-de-jong-nu-denk-ik-over-die-pesters-mooi-ik",
+    "title": "Antoinette Rijpma-de Jong: ‘Nu denk ik over die pesters: mooi, ik heb dat goud misschien wel mede door jullie behaald’",
+    "url": "https://www.nrc.nl/nieuws/2026/12/23/antoinette-rijpma-de-jong-nu-denk-ik-over-die-pesters-mooi-ik-heb-dat-goud-misschien-wel-mede-door-jullie-behaald-a4943330",
     "source": "nrc",
     "date": "2026-12-23",
-    "category": "Samenleving",
-    "summary": "Het onderlinge vertrouwen tussen burgers in Nederland blijft stabiel. Daarnaast signaleert een meerderheid van de Nederlanders veel saamhorigheid en behulpzaamheid in de samenleving.",
+    "category": "Sport",
+    "summary": "Na dertien jaar in de topsport behaalde Antoinette Rijpma-de Jong olympisch goud in Milaan. De schaatsster vertelt dat vervelende ervaringen met pesters in haar jeugd haar juist sterker maakten om haar doelen te bereiken.",
     "keywords": [
-      "onderling vertrouwen",
-      "saamhorigheid",
-      "hulpvaardigheid",
-      "Nederland"
+      "Antoinette Rijpma-de Jong",
+      "schaatsen",
+      "olympisch goud",
+      "Milaan"
     ]
   }
 ];
