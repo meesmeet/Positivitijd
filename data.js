@@ -2,14 +2,14 @@
  * Positivitijd — gecureerde data
  * ----------------------------------------------------------------------------
  * Dit bestand wordt automatisch bijgewerkt door scripts/update-news.mjs.
- * Laatste update: 25 december 2026.
+ * Laatste update: 26 december 2026.
  * Handmatig aanpassen kan ook; zie README.md.
  */
 
 window.NEWS_META = {
-  "updatedAt": "2026-12-25",
-  "updatedAtIso": "2026-12-25T11:44:33.856Z",
-  "articleCount": 10
+  "updatedAt": "2026-12-26",
+  "updatedAtIso": "2026-12-26T11:13:39.188Z",
+  "articleCount": 11
 };
 
 window.NEWS_SOURCES = [
@@ -66,157 +66,168 @@ window.NEWS_SOURCES = [
 
 window.NEWS_ARTICLES = [
   {
-    "id": "zeldzame-papegaaien-overleven-smokkel-schiphol-meeste-eieren",
-    "title": "Zeldzame papegaaien overleven smokkel Schiphol, meeste eieren uitgekomen",
-    "url": "https://nos.nl/artikel/2645317-zeldzame-papegaaien-overleven-smokkel-schiphol-meeste-eieren-uitgekomen",
-    "source": "nos",
-    "date": "2026-12-25",
-    "category": "Dieren",
-    "summary": "Van de 257 beschermde papegaaieneieren die de douane op Schiphol bij reizigers aantrof, zijn er 232 succesvol uitgekomen. Volgens de NVWA maken de zeldzame jonge vogels het goed.",
+    "id": "stoep-vol-bakfiets-weg-deze-tu-delft-student-komt-met-een",
+    "title": "Stoep vol, bakfiets weg? Deze TU Delft-student komt met een verrassend simpele oplossing",
+    "url": "https://www.ad.nl/binnenland/stoep-vol-bakfiets-weg-deze-tu-delft-student-komt-met-een-verrassend-simpele-oplossing~af1e6ffd/",
+    "source": "ad",
+    "date": "2026-12-26",
+    "category": "Gezondheid & wetenschap",
+    "summary": "Een afstudeerder van de TU Delft heeft een speciale fietsbak ontworpen voor bakfietsen. De vinding moet diefstal bemoeilijken en overvolle stoepen tegengaan.",
     "keywords": [
-      "papegaaien",
-      "Schiphol",
-      "NVWA",
-      "smokkel",
-      "eieren"
+      "TU Delft",
+      "bakfietsen",
+      "innovatie",
+      "Kamil Erami"
     ]
   },
   {
-    "id": "het-zeemanshuis-geeft-zeelieden-tijdens-de-kerstdagen-a-home",
-    "title": "Het Zeemanshuis geeft zeelieden tijdens de kerstdagen ‘a home away from home’",
-    "url": "https://www.trouw.nl/verdieping/het-zeemanshuis-in-de-eemshaven-geeft-zeelieden-tijdens-de-kerstdagen-a-home-away-from-home~b2ff5f4a/",
+    "id": "lebron-james-41-en-bronny-james-22-schrijven-geschiedenis-op",
+    "title": "LeBron James (41) en Bronny James (22) schrijven geschiedenis op eerste kerstdag met duel van één minuut",
+    "url": "https://www.ad.nl/andere-sporten/lebron-james-41-en-bronny-james-22-schrijven-geschiedenis-op-eerste-kerstdag-met-duel-van-een-minuut~a15f2429/",
+    "source": "ad",
+    "date": "2026-12-26",
+    "category": "Sport",
+    "summary": "LeBron James en zijn zoon Bronny hebben basketbalgeschiedenis geschreven tijdens een duel tussen de Philadelphia 76ers en de LA Lakers. Het tweetal stond als eerste vader en zoon ooit tegenover elkaar in een NBA-wedstrijd.",
+    "keywords": [
+      "LeBron James",
+      "Bronny James",
+      "NBA",
+      "basketbal"
+    ]
+  },
+  {
+    "id": "aantal-jongeren-dat-hulp-zoekt-om-te-stoppen-met-vapen-sterk",
+    "title": "'Aantal jongeren dat hulp zoekt om te stoppen met vapen sterk gestegen'",
+    "url": "https://nos.nl/artikel/2645392-aantal-jongeren-dat-hulp-zoekt-om-te-stoppen-met-vapen-sterk-gestegen",
+    "source": "nos",
+    "date": "2026-12-26",
+    "category": "Gezondheid & wetenschap",
+    "summary": "Steeds meer jongeren in Nederland zoeken professionele begeleiding om te stoppen met vapen. Dit jaar begonnen volgens zorgorganisaties ruim negenhonderd jongeren tussen de 12 en 23 jaar aan een afkickprogramma.",
+    "keywords": [
+      "vapen",
+      "afkicken",
+      "jongeren",
+      "zorginstellingen"
+    ]
+  },
+  {
+    "id": "verbinding-tijdens-het-kerstdiner-eerst-een-praatje-maken-dan",
+    "title": "Verbinding tijdens het kerstdiner – eerst een praatje maken, dan een foto",
+    "url": "https://www.nrc.nl/nieuws/2026/12/26/verbinding-tijdens-het-kerstdiner-eerst-een-praatje-maken-dan-een-foto-a4944442",
+    "source": "nrc",
+    "date": "2026-12-26",
+    "category": "Samenleving",
+    "summary": "Tijdens een kerstdiner in een kerk vonden ouderen en alleenstaanden gezelschap en verbinding. Vrijwilligers boden persoonlijke aandacht en maakten portretfoto's om de gasten een bijzondere avond te bezorgen.",
+    "keywords": [
+      "kerstdiner",
+      "alleenstaanden",
+      "vrijwilligers",
+      "verbinding"
+    ]
+  },
+  {
+    "id": "kerstgroet-verpleegkundigen-uit-emmen-is-met-miljoenen-views",
+    "title": "Kerstgroet verpleegkundigen uit Emmen is met miljoenen views hit op social media",
+    "url": "https://nos.nl/artikel/2645395-kerstgroet-verpleegkundigen-uit-emmen-is-met-miljoenen-views-hit-op-social-media",
+    "source": "nos",
+    "date": "2026-12-26",
+    "category": "Samenleving",
+    "summary": "Een videokerstboodschap van vijf verpleegkundigen van de afdeling hartbewaking van Treant in Emmen is viraal gegaan. Het filmpje werd binnen enkele dagen miljoenen keren bekeken op sociale media.",
+    "keywords": [
+      "Treant",
+      "Emmen",
+      "verpleegkundigen",
+      "kerstgroet"
+    ]
+  },
+  {
+    "id": "zeldzame-papegaaieneieren-hebben-smokkel-overleefd-en-zijn",
+    "title": "Zeldzame papegaaieneieren hebben smokkel overleefd en zijn uitgekomen",
+    "url": "https://www.nu.nl/dieren/6420987/zeldzame-papegaaieneieren-hebben-smokkel-overleefd-en-zijn-uitgekomen.html",
+    "source": "nu",
+    "date": "2026-12-25",
+    "category": "Dieren",
+    "summary": "Het overgrote deel van ruim tweehonderd gesmokkelde papegaaieneieren die op Schiphol werden onderschept, is veilig uitgekomen. Onderzocht wordt of de jonge vogels kunnen terugkeren naar hun natuurlijke leefomgeving.",
+    "keywords": [
+      "papegaaieneieren",
+      "Schiphol",
+      "dierenwelzijn",
+      "douane"
+    ]
+  },
+  {
+    "id": "coureur-loek-hartog-werd-grootste-superheld-ooit-ik-deed-iets",
+    "title": "Coureur Loek Hartog werd 'grootste superheld ooit': 'Ik deed iets doodnormaals'",
+    "url": "https://www.nu.nl/sport-overig/6419063/coureur-loek-hartog-werd-grootste-superheld-ooit-ik-deed-iets-doodnormaals.html",
+    "source": "nu",
+    "date": "2026-12-25",
+    "category": "Sport",
+    "summary": "Autocoureur Loek Hartog blikt nuchter terug op zijn reddingsactie waarbij hij een concurrent binnen een minuut bevrijdde uit een brandend wrak. De coureur noemt zijn heldendaad zelf volstrekt vanzelfsprekend.",
+    "keywords": [
+      "Loek Hartog",
+      "autosport",
+      "reddingsactie",
+      "Ollie Millroy"
+    ]
+  },
+  {
+    "id": "in-de-baarmoeder-kan-het-net-zo-licht-zijn-als-in-een-nacht-bij",
+    "title": "In de baarmoeder kan het net zo licht zijn als in een nacht bij volle maan",
+    "url": "https://www.volkskrant.nl/wetenschap/in-de-baarmoeder-kan-het-net-zo-licht-zijn-als-in-een-nacht-bij-volle-maan~bf4046e7/",
+    "source": "volkskrant",
+    "date": "2026-12-25",
+    "category": "Gezondheid & wetenschap",
+    "summary": "Volgens de Volkskrant kan er in de baarmoeder evenveel licht doordringen als tijdens een nacht bij volle maan.",
+    "keywords": [
+      "baarmoeder",
+      "wetenschap",
+      "licht",
+      "volle maan"
+    ]
+  },
+  {
+    "id": "dit-ging-er-allemaal-wel-goed-in-2026",
+    "title": "Dit ging er allemaal wél goed in 2026",
+    "url": "https://www.trouw.nl/verdieping/dit-ging-er-allemaal-wel-goed-in-2026~b42945ff/",
     "source": "trouw",
     "date": "2026-12-25",
     "category": "Samenleving",
-    "summary": "Volgens dagblad Trouw biedt het Zeemanshuis zeelieden tijdens de kerstdagen een vertrouwd onderkomen ver van huis.",
+    "summary": "Volgens Trouw waren er in 2026 tal van hoopgevende gebeurtenissen die laten zien wat er het afgelopen jaar allemaal juist wél goed is gegaan.",
     "keywords": [
-      "Zeemanshuis",
-      "zeelieden",
-      "kerstdagen",
-      "haven"
+      "Trouw",
+      "jaaroverzicht",
+      "2026",
+      "vooruitgang"
     ]
   },
   {
-    "id": "hoe-een-krantenverhaal-het-leven-van-een-poolse-arbeidsmigrant",
-    "title": "Hoe een krantenverhaal het leven van een Poolse arbeidsmigrant veranderde: ‘Het voelt alsof ik de loterij heb gewonnen’",
-    "url": "https://www.ad.nl/binnenland/hoe-een-krantenverhaal-het-leven-van-een-poolse-arbeidsmigrant-veranderde-het-voelt-alsof-ik-de-loterij-heb-gewonnen~a0c82861/",
-    "source": "ad",
+    "id": "40-jaar-wereldkerstcircus-in-carre-kinderen-van-toen-komen-nu",
+    "title": "40 jaar Wereldkerstcircus in Carré: 'Kinderen van toen komen nu met hun eigen kinderen'",
+    "url": "https://nos.nl/artikel/2645360-40-jaar-wereldkerstcircus-in-carre-kinderen-van-toen-komen-nu-met-hun-eigen-kinderen",
+    "source": "nos",
     "date": "2026-12-25",
     "category": "Samenleving",
-    "summary": "Het leven van de 49-jarige dakloze arbeidsmigrant Adrian veranderde ingrijpend na een krantenartikel over zijn situatie. De Poolse man woonde in een caravan langs de weg en voelt zich na de hulp als een winnaar.",
+    "summary": "Het Wereldkerstcircus in Koninklijk Theater Carré viert dit jaar zijn veertigste editie. Het evenement is het langstlopende kerstcircus van Nederland en trekt inmiddels al generaties bezoekers naar de piste.",
     "keywords": [
-      "arbeidsmigrant",
-      "dakloosheid",
-      "krantenverhaal",
-      "hulpverlening"
+      "Wereldkerstcircus",
+      "Theater Carré",
+      "Amsterdam",
+      "jubileum"
     ]
   },
   {
-    "id": "jess-12-uit-engeland-vindt-mammoettand-van-700-000-jaar-oud",
-    "title": "Jess (12) uit Engeland vindt mammoettand van 700.000 jaar oud",
-    "url": "https://www.ad.nl/buitenland/jess-12-uit-engeland-vindt-mammoettand-van-700-000-jaar-oud~a8954b4d/",
-    "source": "ad",
-    "date": "2026-12-25",
-    "category": "Gezondheid & wetenschap",
-    "summary": "Tijdens een strandwandeling in Engeland stuitte de twaalfjarige Jess op een bijzonder fossiel. Het bleek te gaan om een zevenhonderdduizend jaar oude tand van een steppemammoet.",
-    "keywords": [
-      "fossiel",
-      "mammoettand",
-      "steppemammoet",
-      "Engeland",
-      "strandvondst"
-    ]
-  },
-  {
-    "id": "serious-request-haalt-recordbedrag-van-18-6-miljoen-euro-op",
-    "title": "Serious Request haalt recordbedrag van 18,6 miljoen euro op voor kinderen met brandwonden",
-    "url": "https://www.nrc.nl/nieuws/2026/12/24/serious-request-haalt-recordbedrag-van-186-miljoen-euro-op-voor-kinderen-met-brandwonden-a4944589",
-    "source": "nrc",
+    "id": "3fm-serious-request-breekt-opnieuw-record-18-6-miljoen-voor",
+    "title": "3FM Serious Request breekt opnieuw record: 18,6 miljoen voor Brandwonden Stichting",
+    "url": "https://nos.nl/artikel/2645270-3fm-serious-request-breekt-opnieuw-record-18-6-miljoen-voor-brandwonden-stichting",
+    "source": "nos",
     "date": "2026-12-24",
     "category": "Samenleving",
-    "summary": "De benefietactie Serious Request heeft in Arnhem een recordbedrag van ruim 18,6 miljoen euro opgehaald. Het ingezamelde geld wordt gebruikt voor een nieuw brandwondencentrum voor kinderen.",
+    "summary": "De inzamelingsactie 3FM Serious Request heeft in Arnhem een nieuw record gevestigd met ruim 18,6 miljoen euro. De opbrengst gaat naar de Brandwonden Stichting.",
     "keywords": [
       "Serious Request",
-      "Glazen Huis",
       "Brandwonden Stichting",
       "Arnhem",
-      "goed doel"
-    ]
-  },
-  {
-    "id": "nasa-doet-mee-aan-kerstgedachte-met-foto-van",
-    "title": "NASA doet mee aan kerstgedachte met foto van 'kerstboomsterrenstelsel'",
-    "url": "https://www.nu.nl/wetenschap/6420946/nasa-doet-mee-aan-kerstgedachte-met-foto-van-kerstboomsterrenstelsel.html",
-    "source": "nu",
-    "date": "2026-12-24",
-    "category": "Gezondheid & wetenschap",
-    "summary": "De Amerikaanse ruimtevaartorganisatie NASA deelde op kerstavond beelden van een opvallend sterrencluster. De groep sterren staat op zo'n 2.500 lichtjaar van de aarde en heeft veel weg van een verlichte kerstboom.",
-    "keywords": [
-      "NASA",
-      "ruimtevaart",
-      "sterrencluster",
-      "astronomie"
-    ]
-  },
-  {
-    "id": "vogelaars-in-de-ban-van-zeldzame-vogel-in-breukelen-daar-moet",
-    "title": "Vogelaars in de ban van zeldzame vogel in Breukelen: 'Daar móét ik heen'",
-    "url": "https://nos.nl/artikel/2645273-vogelaars-in-de-ban-van-zeldzame-vogel-in-breukelen-daar-moet-ik-heen",
-    "source": "nos",
-    "date": "2026-12-24",
-    "category": "Dieren",
-    "summary": "Vogelliefhebbers reizen massaal naar Breukelen om een zeer zeldzame maskergors te observeren. Het is pas de elfde keer dat deze vogel in Nederland is vastgelegd.",
-    "keywords": [
-      "maskergors",
-      "vogelaars",
-      "Breukelen",
-      "biodiversiteit"
-    ]
-  },
-  {
-    "id": "toyota-produceert-in-2027-voor-het-eerst-meer-hybride-auto-s",
-    "title": "Toyota produceert in 2027 voor het eerst meer hybride auto's dan benzinewagens",
-    "url": "https://www.nu.nl/economie/6420929/toyota-produceert-in-2027-voor-het-eerst-meer-hybride-autos-dan-benzinewagens.html",
-    "source": "nu",
-    "date": "2026-12-24",
-    "category": "Natuur & klimaat",
-    "summary": "Autofabrikant Toyota verwacht in 2027 voor de eerste keer meer hybride wagens dan benzineauto's te bouwen. Van de tien miljoen geplande voertuigen zal ruim de helft over een hybride motor beschikken.",
-    "keywords": [
-      "Toyota",
-      "hybride auto's",
-      "autobranche",
-      "verduurzaming"
-    ]
-  },
-  {
-    "id": "nieuw-advies-over-vitamine-k-drie-keer-hoge-dosis-voor",
-    "title": "Nieuw advies over vitamine K: drie keer hoge dosis voor pasgeborenen",
-    "url": "https://nos.nl/artikel/2645213-nieuw-advies-over-vitamine-k-drie-keer-hoge-dosis-voor-pasgeborenen",
-    "source": "nos",
-    "date": "2026-12-24",
-    "category": "Gezondheid & wetenschap",
-    "summary": "Artsen en verloskundigen adviseren om baby's na de geboorte driemaal een hoge dosis vitamine K via druppels te geven. Het voorstel aan het ministerie moet ernstige en zeldzame bloedingen bij pasgeborenen voorkomen.",
-    "keywords": [
-      "vitamine K",
-      "pasgeborenen",
-      "baby's",
-      "kinderartsen",
-      "gezondheidszorg"
-    ]
-  },
-  {
-    "id": "antoinette-rijpma-de-jong-nu-denk-ik-over-die-pesters-mooi-ik",
-    "title": "Antoinette Rijpma-de Jong: ‘Nu denk ik over die pesters: mooi, ik heb dat goud misschien wel mede door jullie behaald’",
-    "url": "https://www.nrc.nl/nieuws/2026/12/23/antoinette-rijpma-de-jong-nu-denk-ik-over-die-pesters-mooi-ik-heb-dat-goud-misschien-wel-mede-door-jullie-behaald-a4943330",
-    "source": "nrc",
-    "date": "2026-12-23",
-    "category": "Sport",
-    "summary": "Na dertien jaar in de topsport behaalde Antoinette Rijpma-de Jong olympisch goud in Milaan. De schaatsster vertelt dat vervelende ervaringen met pesters in haar jeugd haar juist sterker maakten om haar doelen te bereiken.",
-    "keywords": [
-      "Antoinette Rijpma-de Jong",
-      "schaatsen",
-      "olympisch goud",
-      "Milaan"
+      "inzamelingsactie"
     ]
   }
 ];
