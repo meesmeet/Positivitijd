@@ -2,14 +2,14 @@
  * Positivitijd — gecureerde data
  * ----------------------------------------------------------------------------
  * Dit bestand wordt automatisch bijgewerkt door scripts/update-news.mjs.
- * Laatste update: 27 december 2026.
+ * Laatste update: 28 december 2026.
  * Handmatig aanpassen kan ook; zie README.md.
  */
 
 window.NEWS_META = {
-  "updatedAt": "2026-12-27",
-  "updatedAtIso": "2026-12-27T11:23:36.046Z",
-  "articleCount": 13
+  "updatedAt": "2026-12-28",
+  "updatedAtIso": "2026-12-28T13:37:17.092Z",
+  "articleCount": 12
 };
 
 window.NEWS_SOURCES = [
@@ -66,199 +66,185 @@ window.NEWS_SOURCES = [
 
 window.NEWS_ARTICLES = [
   {
-    "id": "nederland-stevent-af-op-recordexport-stroom-belgie-dit-jaar",
-    "title": "Nederland stevent af op recordexport stroom, België dit jaar grootafnemer",
-    "url": "https://nos.nl/artikel/2645478-nederland-stevent-af-op-recordexport-stroom-belgie-dit-jaar-grootafnemer",
-    "source": "nos",
-    "date": "2026-12-27",
-    "category": "Natuur & klimaat",
-    "summary": "Nederland exporteert dit jaar een recordhoeveelheid elektriciteit, waarbij ruim tien procent van alle opgewekte stroom de grens overging. Het grootste aandeel van deze stroomlevering ging naar België.",
+    "id": "beau-greaves-schrijft-geschiedenis-op-wk-darts-ze-is-echt-een",
+    "title": "Beau Greaves schrijft geschiedenis op WK darts: 'Ze is echt een inspiratie'",
+    "url": "https://www.rtl.nl/nieuws/sport/artikel/5672857/greaves-inspiratie-voor-jonge-darters",
+    "source": "rtlnieuws",
+    "date": "2026-12-28",
+    "category": "Sport",
+    "summary": "Greaves bereikte als eerste vrouw ooit de laatste zestien van het WK darts in Londen. Haar historische prestatie geldt als een grote inspiratiebron voor jonge vrouwelijke darters.",
     "keywords": [
-      "elektriciteitsexport",
-      "stroom",
-      "België",
-      "energievoorziening",
-      "Nederland"
+      "Beau Greaves",
+      "WK darts",
+      "geschiedenis",
+      "darten"
     ]
   },
   {
-    "id": "met-walrussen-en-pinguins-de-noordzee-in",
-    "title": "Met walrussen en pinguïns de Noordzee in",
-    "url": "https://www.nrc.nl/nieuws/2026/12/27/met-walrussen-en-pinguins-de-noordzee-in-a4944136",
+    "id": "kaiserwetter-voor-veel-wintersporters-zon-verse-sneeuw-en",
+    "title": "‘Kaiserwetter’ voor veel wintersporters: zon, verse sneeuw en perfecte pistes in de Alpen",
+    "url": "https://www.ad.nl/buitenland/kaiserwetter-voor-veel-wintersporters-zon-verse-sneeuw-en-perfecte-pistes-in-de-alpen~a9d2ddcf/",
+    "source": "ad",
+    "date": "2026-12-28",
+    "category": "Samenleving",
+    "summary": "Wintersporters in de Alpen treffen ideale condities dankzij volop zonneschijn en een flink pak verse sneeuw. De skipistes in onder meer Oostenrijk, Frankrijk en Zwitserland liggen er uitstekend bij.",
+    "keywords": [
+      "Alpen",
+      "wintersport",
+      "sneeuw",
+      "skipistes"
+    ]
+  },
+  {
+    "id": "schaatsster-lancee-wint-nk-allround-voor-tweede-keer-op-rij",
+    "title": "Schaatsster Lancee wint NK allround voor tweede keer op rij",
+    "url": "https://www.rtl.nl/nieuws/sport/artikel/5672875/schaatsster-lancee-wint-nk-allround-voor-tweede-keer-op-rij",
+    "source": "rtlnieuws",
+    "date": "2026-12-28",
+    "category": "Sport",
+    "summary": "Gioya Lancee heeft voor het tweede achtereenvolgende jaar het Nederlands kampioenschap allround gewonnen. Op de beslissende 5000 meter wist de schaatsster haar voorsprong op Joy Beune met succes te verdedigen.",
+    "keywords": [
+      "Gioya Lancee",
+      "NK allround",
+      "langebaanschaatsen",
+      "Joy Beune"
+    ]
+  },
+  {
+    "id": "wat-ooit-een-statussymbool-was-voor-de-rijken-is-tegenwoordig",
+    "title": "Wat ooit een statussymbool was voor de rijken, is tegenwoordig een invasieve exoot. Én Nederlandse stadsnatuur",
+    "url": "https://www.nrc.nl/nieuws/2026/12/28/wat-ooit-een-statussymbool-was-voor-de-rijken-is-tegenwoordig-een-invasieve-exoot-en-nederlandse-stadsnatuur-a4942625",
+    "source": "nrc",
+    "date": "2026-12-28",
+    "category": "Natuur & klimaat",
+    "summary": "Dick de Vos brengt met een canon de veelzijdige Nederlandse stadsnatuur voor het voetlicht. Daarin beschrijft hij de verhalen achter zowel inheemse soorten als ingeburgerde exoten in de stad.",
+    "keywords": [
+      "stadsnatuur",
+      "Dick de Vos",
+      "biodiversiteit",
+      "flora en fauna"
+    ]
+  },
+  {
+    "id": "hoe-bodempjes-bier-worden-omgebrouwen-naar-wagengin-goed-voor",
+    "title": "Hoe bodempjes bier worden omgebrouwen naar WagenGin: goed voor de boer én voor de biodiversiteit",
+    "url": "https://www.trouw.nl/nieuws/hoe-bodempjes-bier-worden-omgebrouwen-naar-wagengin-goed-voor-de-boer-en-voor-de-biodiversiteit~bffd925f/",
+    "source": "trouw",
+    "date": "2026-12-28",
+    "category": "Natuur & klimaat",
+    "summary": "Volgens Trouw worden overgebleven resten bier verwerkt tot zogeheten WagenGin. Dit circulaire initiatief biedt voordelen voor zowel agrarische ondernemers als de biodiversiteit.",
+    "keywords": [
+      "WagenGin",
+      "bier",
+      "circulariteit",
+      "biodiversiteit"
+    ]
+  },
+  {
+    "id": "oranje-international-esmee-brugts-beloond-met-nieuw-contract",
+    "title": "Oranje-international Esmee Brugts beloond met nieuw contract bij FC Barcelona",
+    "url": "https://www.ad.nl/voetbal/oranje-international-esmee-brugts-beloond-met-nieuw-contract-bij-fc-barcelona~ae3ea913/",
+    "source": "ad",
+    "date": "2026-12-28",
+    "category": "Sport",
+    "summary": "Esmee Brugts blijft langer verbonden aan FC Barcelona. De 23-jarige Nederlandse voetbalinternational heeft haar contract bij de Spaanse topclub verlengd tot medio 2030.",
+    "keywords": [
+      "Esmee Brugts",
+      "FC Barcelona",
+      "Oranje Leeuwinnen",
+      "vrouwenvoetbal"
+    ]
+  },
+  {
+    "id": "pathe-heeft-dankzij-avengers-en-dune-films-succesvolste-week-in",
+    "title": "Pathé heeft dankzij Avengers- en Dune-films succesvolste week in ruim tien jaar",
+    "url": "https://www.nu.nl/film/6421138/pathe-heeft-dankzij-avengers-en-dune-films-succesvolste-week-in-ruim-tien-jaar.html",
+    "source": "nu",
+    "date": "2026-12-28",
+    "category": "Samenleving",
+    "summary": "Bioscoopketen Pathé beleefde met 582.000 bezoekers in een week tijd de drukste periode in ruim tien jaar. De grote toeloop was vooral te danken aan de nieuwste films uit de reeksen Avengers en Dune.",
+    "keywords": [
+      "Pathé",
+      "bioscopen",
+      "Avengers",
+      "Dune",
+      "bezoekersrecord"
+    ]
+  },
+  {
+    "id": "in-de-wereldwijde-energietransitie-bezit-mali-belangrijke",
+    "title": "In de wereldwijde energietransitie bezit Mali belangrijke troefkaarten",
+    "url": "https://nos.nl/artikel/2645575-in-de-wereldwijde-energietransitie-bezit-mali-belangrijke-troefkaarten",
+    "source": "nos",
+    "date": "2026-12-28",
+    "category": "Wereld",
+    "summary": "Mali en de rest van Afrika kunnen dankzij grote voorraden kritieke mineralen een sleutelrol vervullen in de wereldwijde energietransitie. Het continent herbergt naar schatting bijna een derde van deze strategische reserves.",
+    "keywords": [
+      "Mali",
+      "Afrika",
+      "energietransitie",
+      "mineralen"
+    ]
+  },
+  {
+    "id": "kustwacht-redt-op-beide-kerstdagen-belgen-uit-zeeuws",
+    "title": "Kustwacht redt op beide kerstdagen Belgen uit Zeeuws natuurgebied",
+    "url": "https://www.nu.nl/binnenland/6421111/kustwacht-redt-op-beide-kerstdagen-belgen-uit-zeeuws-natuurgebied.html",
+    "source": "nu",
+    "date": "2026-12-27",
+    "category": "Samenleving",
+    "summary": "De Kustwacht heeft op beide kerstdagen wandelaars gered uit het Verdronken Land van Saeftinghe. De groep was in het Zeeuwse natuurgebied verrast door het opkomende getij en ingesloten door het water.",
+    "keywords": [
+      "Kustwacht",
+      "Verdronken Land van Saeftinghe",
+      "Zeeland",
+      "reddingsactie"
+    ]
+  },
+  {
+    "id": "bij-dansevent-de-jukebox-gaan-ouderen-los-op-bad-bunny-en-de",
+    "title": "Bij dansevent De Jukebox gaan ouderen los op Bad Bunny en de Stones",
+    "url": "https://www.trouw.nl/binnenland/bij-dansevent-de-jukebox-gaan-ouderen-los-op-bad-bunny-en-de-stones~b1d7f247/",
+    "source": "trouw",
+    "date": "2026-12-27",
+    "category": "Samenleving",
+    "summary": "Volgens Trouw gaan senioren uitbundig dansen tijdens het evenement De Jukebox. De muzikale voorkeur van de oudere bezoekers varieert daarbij van The Rolling Stones tot Bad Bunny.",
+    "keywords": [
+      "De Jukebox",
+      "dansfeest",
+      "senioren",
+      "Bad Bunny",
+      "The Rolling Stones"
+    ]
+  },
+  {
+    "id": "het-brein-is-heel-dynamisch-dus-ondanks-wat-je-hebt-meegemaakt",
+    "title": "‘Het brein is heel dynamisch. Dus ondanks wat je hebt meegemaakt, ondanks je genetische bagage: er is ruimte voor verandering’",
+    "url": "https://www.nrc.nl/nieuws/2026/12/27/het-brein-is-heel-dynamisch-dus-ondanks-wat-je-hebt-meegemaakt-ondanks-je-genetische-bagage-er-is-ruimte-voor-verandering-a4942087",
+    "source": "nrc",
+    "date": "2026-12-27",
+    "category": "Gezondheid & wetenschap",
+    "summary": "Neuroloog Steven Laureys legt in zijn boek Het flexibele brein uit dat de hersenen dynamisch zijn en zich kunnen aanpassen. Daarmee biedt de arts hoop op verandering, ongeacht iemands ervaringen of genetische aanleg.",
+    "keywords": [
+      "Steven Laureys",
+      "Het flexibele brein",
+      "neurologie",
+      "hersenen"
+    ]
+  },
+  {
+    "id": "de-internationale-nachttrein-maakt-een-voorzichtige-comeback",
+    "title": "De internationale nachttrein maakt een voorzichtige comeback",
+    "url": "https://www.nrc.nl/nieuws/2026/12/27/de-internationale-nachttrein-maakt-een-voorzichtige-comeback-a4944290",
     "source": "nrc",
     "date": "2026-12-27",
     "category": "Samenleving",
-    "summary": "Leden van de Walrusclub Westland trotseren wekelijks weer en wind om in het koude zeewater van de Noordzee te zwemmen. De groep houdt deze gezamenlijke duik al meer dan vier jaar vol.",
+    "summary": "De internationale nachttrein is bezig aan een voorzichtige heropleving in Europa. Nieuwe initiatieven van onder meer NS en European Sleeper blazen het reizen per slaaptrein nieuw leven in.",
     "keywords": [
-      "Walrusclub Westland",
-      "zeezwemmen",
-      "Noordzee",
-      "winterduik"
-    ]
-  },
-  {
-    "id": "na-6-5-jaar-zag-rezan-zijn-gezin-terug-ze-was-nog-mooier-dan-in",
-    "title": "Na 6,5 jaar zag Rezan zijn gezin terug: ‘Ze was nog mooier dan in mijn herinnering’",
-    "url": "https://www.ad.nl/binnenland/na-6-5-jaar-zag-rezan-zijn-gezin-terug-ze-was-nog-mooier-dan-in-mijn-herinnering~a51a64e1/",
-    "source": "ad",
-    "date": "2026-12-27",
-    "category": "Samenleving",
-    "summary": "Na een scheiding van ruim zes jaar is Rezan Habash in Middelburg herenigd met zijn echtgenote en kinderen. Na jarenlang wachten kon hij zijn gezin daar weer in de armen sluiten.",
-    "keywords": [
-      "Rezan Habash",
-      "gezinshereniging",
-      "Middelburg"
-    ]
-  },
-  {
-    "id": "emma-watson-behaalt-master-aan-oxford-het-was-een-droom-om-hier",
-    "title": "Emma Watson behaalt master aan Oxford: ‘Het was een droom om hier te studeren’",
-    "url": "https://www.ad.nl/show/emma-watson-behaalt-master-aan-oxford-het-was-een-droom-om-hier-te-studeren~afdd89b8/",
-    "source": "ad",
-    "date": "2026-12-27",
-    "category": "Samenleving",
-    "summary": "Actrice Emma Watson heeft haar masteropleiding in creatief schrijven met succes afgerond aan de Universiteit van Oxford. Daarmee heeft de Britse actrice een langgekoesterde persoonlijke droom voltooid.",
-    "keywords": [
-      "Emma Watson",
-      "Universiteit van Oxford",
-      "studie",
-      "creatief schrijven"
-    ]
-  },
-  {
-    "id": "franse-judobroers-verrichten-heldendaad-door-skier-uit-lawine",
-    "title": "Franse judobroers verrichten heldendaad door skiër uit lawine te redden",
-    "url": "https://nos.nl/artikel/2645446-franse-judobroers-verrichten-heldendaad-door-skier-uit-lawine-te-redden",
-    "source": "nos",
-    "date": "2026-12-26",
-    "category": "Samenleving",
-    "summary": "De Franse judoka Dayyan Boulemtafes en zijn broer Shain hebben op kerstavond een bedolven skiër gered. Het tweetal wist de sporter op tijd uit een lawine te bevrijden.",
-    "keywords": [
-      "Dayyan Boulemtafes",
-      "Shain Boulemtafes",
-      "reddingsactie",
-      "lawine",
-      "judoka"
-    ]
-  },
-  {
-    "id": "tijdens-de-nachtdienst-van-verloskundige-jurren-34-zien-vijf",
-    "title": "Tijdens de nachtdienst van verloskundige Jurren (34) zien vijf nieuwe ‘wereldburgers’ het licht",
-    "url": "https://www.trouw.nl/tijdgeest/tijdens-de-nachtdienst-van-verloskundige-jurren-34-zien-vijf-nieuwe-wereldburgers-het-licht~bff965d7/",
-    "source": "trouw",
-    "date": "2026-12-26",
-    "category": "Samenleving",
-    "summary": "Volgens Trouw zijn er tijdens een enkele nachtdienst van de 34-jarige verloskundige Jurren vijf baby's ter wereld gekomen.",
-    "keywords": [
-      "verloskunde",
-      "geboorte",
-      "nachtdienst",
-      "baby"
-    ]
-  },
-  {
-    "id": "bijzonder-jaar-voor-groninger-kerken-na-overname-zes-monumenten",
-    "title": "Bijzonder jaar voor Groninger Kerken na overname zes monumenten",
-    "url": "https://nos.nl/artikel/2645439-bijzonder-jaar-voor-groninger-kerken-na-overname-zes-monumenten",
-    "source": "nos",
-    "date": "2026-12-26",
-    "category": "Samenleving",
-    "summary": "Stichting Groninger Kerken heeft dit jaar zes historische kerken overgenomen om als rijksmonument te behouden, vier meer dan het jaarlijkse gemiddelde. Het aantal bewaarde monumentale kerken in de provincie stijgt daarmee naar 109.",
-    "keywords": [
-      "Groninger Kerken",
-      "erfgoed",
-      "rijksmonumenten",
-      "Groningen"
-    ]
-  },
-  {
-    "id": "het-gaat-niet-overal-slecht-met-de-nederlandse-natuur-de",
-    "title": "Het gaat niet overal slecht met de Nederlandse natuur: de lichtpuntjes van dit jaar",
-    "url": "https://www.nu.nl/binnenland/6420342/het-gaat-niet-overal-slecht-met-de-nederlandse-natuur-de-lichtpuntjes-van-dit-jaar.html",
-    "source": "nu",
-    "date": "2026-12-26",
-    "category": "Natuur & klimaat",
-    "summary": "Hoewel de Nederlandse natuur onder druk staat, signaleert NU.nl op verschillende plekken in het land ook duidelijke positieve ontwikkelingen en ecologische lichtpuntjes over het afgelopen jaar.",
-    "keywords": [
-      "natuurherstel",
-      "ecologie",
-      "biodiversiteit",
-      "Nederland"
-    ]
-  },
-  {
-    "id": "meer-nederlanders-worden-buddy-van-vluchtelingen-integratie",
-    "title": "Meer Nederlanders worden buddy van vluchtelingen, 'integratie begint bij contact'",
-    "url": "https://nos.nl/artikel/2645433-meer-nederlanders-worden-buddy-van-vluchtelingen-integratie-begint-bij-contact",
-    "source": "nos",
-    "date": "2026-12-26",
-    "category": "Samenleving",
-    "summary": "De organisatie Buddy to Buddy meldt dat steeds meer Nederlanders zich opgeven als buddy voor nieuwkomers. In twee jaar tijd steeg het aantal aanmeldingen van 12.500 naar twintigduizend.",
-    "keywords": [
-      "Buddy to Buddy",
-      "vrijwilligers",
-      "integratie",
-      "nieuwkomers"
-    ]
-  },
-  {
-    "id": "een-gigantische-plek-voor-dieren-die-geen-plek-kennen-ze-hebben",
-    "title": "Een gigantische plek voor dieren die geen plek kennen: ’Ze hebben kort lontje'",
-    "url": "https://www.nu.nl/binnenland/6421033/een-gigantische-plek-voor-dieren-die-geen-plek-kennen-ze-hebben-kort-lontje.html",
-    "source": "nu",
-    "date": "2026-12-26",
-    "category": "Dieren",
-    "summary": "Stichting Dierenthuis in Almere viert al 25 jaar de feestdagen met gehandicapte en chronisch zieke asieldieren. De organisatie biedt een warm en permanent onderkomen aan dieren die niet meer regulier herplaatst kunnen worden.",
-    "keywords": [
-      "Stichting Dierenthuis",
-      "Almere",
-      "dierenopvang",
-      "asieldieren"
-    ]
-  },
-  {
-    "id": "van-der-poel-wint-ondanks-val-cross-in-gavere-en-houdt",
-    "title": "Van der Poel wint ondanks val cross in Gavere en houdt imposante reeks in stand",
-    "url": "https://www.nu.nl/sport-overig/6421044/van-der-poel-wint-ondanks-val-cross-in-gavere-en-houdt-imposante-reeks-in-stand.html",
-    "source": "nu",
-    "date": "2026-12-26",
-    "category": "Sport",
-    "summary": "Ondanks een valpartij heeft achtvoudig wereldkampioen Mathieu van der Poel de veldrit in het Belgische Gavere gewonnen. Daarmee zette hij zijn succesvolle zegereeks voort.",
-    "keywords": [
-      "Mathieu van der Poel",
-      "veldrijden",
-      "Gavere",
-      "wielersport"
-    ]
-  },
-  {
-    "id": "steeds-meer-jongeren-zoeken-professionele-hulp-om-te-stoppen",
-    "title": "‘Steeds meer jongeren zoeken professionele hulp om te stoppen met vapen’",
-    "url": "https://www.volkskrant.nl/binnenland/steeds-meer-jongeren-zoeken-professionele-hulp-om-te-stoppen-met-vapen~b40ec5f4/",
-    "source": "volkskrant",
-    "date": "2026-12-26",
-    "category": "Gezondheid & wetenschap",
-    "summary": "Volgens de Volkskrant zoeken steeds meer jongeren professionele ondersteuning om van hun vapeverslaving af te komen.",
-    "keywords": [
-      "vapen",
-      "jongeren",
-      "verslavingszorg",
-      "gezondheid"
-    ]
-  },
-  {
-    "id": "voor-het-eerst-vrouw-benoemd-tot-secretaris-generaal-vn-wie-is",
-    "title": "Voor het eerst vrouw benoemd tot secretaris-generaal VN. Wie is carrière­diplomaat Catherine Pollard?",
-    "url": "https://www.volkskrant.nl/buitenland/voor-het-eerst-vrouw-benoemd-tot-secretaris-generaal-vn-wie-is-carriere-diplomaat-catherine-pollard~bac63538/",
-    "source": "volkskrant",
-    "date": "2026-12-25",
-    "category": "Wereld",
-    "summary": "Volgens de Volkskrant is Catherine Pollard als eerste vrouw ooit aangesteld als secretaris-generaal van de Verenigde Naties.",
-    "keywords": [
-      "Catherine Pollard",
-      "Verenigde Naties",
-      "secretaris-generaal",
-      "diplomatie"
+      "nachttrein",
+      "European Sleeper",
+      "NS",
+      "treinreizen"
     ]
   }
 ];
