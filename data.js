@@ -2,14 +2,14 @@
  * Positivitijd — gecureerde data
  * ----------------------------------------------------------------------------
  * Dit bestand wordt automatisch bijgewerkt door scripts/update-news.mjs.
- * Laatste update: 28 december 2026.
+ * Laatste update: 29 december 2026.
  * Handmatig aanpassen kan ook; zie README.md.
  */
 
 window.NEWS_META = {
-  "updatedAt": "2026-12-28",
-  "updatedAtIso": "2026-12-28T13:37:17.092Z",
-  "articleCount": 12
+  "updatedAt": "2026-12-29",
+  "updatedAtIso": "2026-12-29T12:58:10.150Z",
+  "articleCount": 11
 };
 
 window.NEWS_SOURCES = [
@@ -66,185 +66,171 @@ window.NEWS_SOURCES = [
 
 window.NEWS_ARTICLES = [
   {
-    "id": "beau-greaves-schrijft-geschiedenis-op-wk-darts-ze-is-echt-een",
-    "title": "Beau Greaves schrijft geschiedenis op WK darts: 'Ze is echt een inspiratie'",
-    "url": "https://www.rtl.nl/nieuws/sport/artikel/5672857/greaves-inspiratie-voor-jonge-darters",
-    "source": "rtlnieuws",
-    "date": "2026-12-28",
+    "id": "drones-leken-onhaalbaar-maar-nu-vliegen-ze-toch-mee-tijdens",
+    "title": "Drones leken onhaalbaar, maar nu vliegen ze tóch mee tijdens Nationale Vuurwerk",
+    "url": "https://www.ad.nl/rotterdam/drones-leken-onhaalbaar-maar-nu-vliegen-ze-toch-mee-tijdens-nationale-vuurwerk~ac0f20a4/",
+    "source": "ad",
+    "date": "2026-12-29",
+    "category": "Samenleving",
+    "summary": "Tijdens het Nationale Vuurwerk in Rotterdam vliegen dit jaar voor het eerst drones mee. Hoewel een dergelijke show lange tijd te duur en onbereikbaar leek, is het de organisatie toch gelukt.",
+    "keywords": [
+      "Nationaal Vuurwerk",
+      "Rotterdam",
+      "droneshow",
+      "jaarwisseling"
+    ]
+  },
+  {
+    "id": "femke-kok-krijgt-alsnog-ticket-voor-ek-sprint-na",
+    "title": "Femke Kok krijgt alsnog ticket voor EK sprint na diskwalificatie op NK",
+    "url": "https://www.nu.nl/schaatsen/6421219/femke-kok-krijgt-alsnog-ticket-voor-ek-sprint-na-diskwalificatie-op-nk.html",
+    "source": "nu",
+    "date": "2026-12-29",
     "category": "Sport",
-    "summary": "Greaves bereikte als eerste vrouw ooit de laatste zestien van het WK darts in Londen. Haar historische prestatie geldt als een grote inspiratiebron voor jonge vrouwelijke darters.",
+    "summary": "Schaatser Femke Kok mag begin januari alsnog deelnemen aan het EK sprint in Heerenveen. De KNSB heeft de regerend wereldkampioene een aanwijsplaats toegekend nadat zij op het recente NK werd gediskwalificeerd.",
+    "keywords": [
+      "Femke Kok",
+      "KNSB",
+      "EK sprint",
+      "schaatsen",
+      "Heerenveen"
+    ]
+  },
+  {
+    "id": "oude-beelden-duiken-op-michael-van-gerwen-voorspelt-grote",
+    "title": "Oude beelden duiken op: Michael van Gerwen voorspelt grote toekomst voor 12-jarige Beau Greaves",
+    "url": "https://www.ad.nl/darts/oude-beelden-duiken-op-michael-van-gerwen-voorspelt-grote-toekomst-voor-12-jarige-beau-greaves~a6af4357/",
+    "source": "ad",
+    "date": "2026-12-29",
+    "category": "Sport",
+    "summary": "Beau Greaves heeft als eerste vrouwelijke darter ooit de laatste zestien van het WK darts bereikt. Rondom haar wedstrijd tegen voormalig wereldkampioen Rob Cross doken beelden op waarin Michael van Gerwen haar talent al tien jaar geleden voorspelde.",
     "keywords": [
       "Beau Greaves",
       "WK darts",
-      "geschiedenis",
-      "darten"
+      "Michael van Gerwen",
+      "Rob Cross"
     ]
   },
   {
-    "id": "kaiserwetter-voor-veel-wintersporters-zon-verse-sneeuw-en",
-    "title": "‘Kaiserwetter’ voor veel wintersporters: zon, verse sneeuw en perfecte pistes in de Alpen",
-    "url": "https://www.ad.nl/buitenland/kaiserwetter-voor-veel-wintersporters-zon-verse-sneeuw-en-perfecte-pistes-in-de-alpen~a9d2ddcf/",
-    "source": "ad",
-    "date": "2026-12-28",
-    "category": "Samenleving",
-    "summary": "Wintersporters in de Alpen treffen ideale condities dankzij volop zonneschijn en een flink pak verse sneeuw. De skipistes in onder meer Oostenrijk, Frankrijk en Zwitserland liggen er uitstekend bij.",
-    "keywords": [
-      "Alpen",
-      "wintersport",
-      "sneeuw",
-      "skipistes"
-    ]
-  },
-  {
-    "id": "schaatsster-lancee-wint-nk-allround-voor-tweede-keer-op-rij",
-    "title": "Schaatsster Lancee wint NK allround voor tweede keer op rij",
-    "url": "https://www.rtl.nl/nieuws/sport/artikel/5672875/schaatsster-lancee-wint-nk-allround-voor-tweede-keer-op-rij",
-    "source": "rtlnieuws",
-    "date": "2026-12-28",
-    "category": "Sport",
-    "summary": "Gioya Lancee heeft voor het tweede achtereenvolgende jaar het Nederlands kampioenschap allround gewonnen. Op de beslissende 5000 meter wist de schaatsster haar voorsprong op Joy Beune met succes te verdedigen.",
-    "keywords": [
-      "Gioya Lancee",
-      "NK allround",
-      "langebaanschaatsen",
-      "Joy Beune"
-    ]
-  },
-  {
-    "id": "wat-ooit-een-statussymbool-was-voor-de-rijken-is-tegenwoordig",
-    "title": "Wat ooit een statussymbool was voor de rijken, is tegenwoordig een invasieve exoot. Én Nederlandse stadsnatuur",
-    "url": "https://www.nrc.nl/nieuws/2026/12/28/wat-ooit-een-statussymbool-was-voor-de-rijken-is-tegenwoordig-een-invasieve-exoot-en-nederlandse-stadsnatuur-a4942625",
-    "source": "nrc",
-    "date": "2026-12-28",
+    "id": "zand-en-grindwinning-langs-maas-stopt-na-20-jaar-limburg-stukje",
+    "title": "Zand- en grindwinning langs Maas stopt na 20 jaar: 'Limburg stukje veiliger gemaakt'",
+    "url": "https://nos.nl/artikel/2645735-zand-en-grindwinning-langs-maas-stopt-na-20-jaar-limburg-stukje-veiliger-gemaakt",
+    "source": "nos",
+    "date": "2026-12-29",
     "category": "Natuur & klimaat",
-    "summary": "Dick de Vos brengt met een canon de veelzijdige Nederlandse stadsnatuur voor het voetlicht. Daarin beschrijft hij de verhalen achter zowel inheemse soorten als ingeburgerde exoten in de stad.",
+    "summary": "De winning van zand en grind langs de Grensmaas tussen Maastricht en Roosteren stopt definitief na twintig jaar. De grootschalige herinrichting van de rivier heeft ertoe bijgedragen dat Limburg beter beschermd is tegen overstromingen.",
     "keywords": [
-      "stadsnatuur",
-      "Dick de Vos",
-      "biodiversiteit",
-      "flora en fauna"
+      "Grensmaas",
+      "Limburg",
+      "Maas",
+      "waterveiligheid",
+      "rivierherstel"
     ]
   },
   {
-    "id": "hoe-bodempjes-bier-worden-omgebrouwen-naar-wagengin-goed-voor",
-    "title": "Hoe bodempjes bier worden omgebrouwen naar WagenGin: goed voor de boer én voor de biodiversiteit",
-    "url": "https://www.trouw.nl/nieuws/hoe-bodempjes-bier-worden-omgebrouwen-naar-wagengin-goed-voor-de-boer-en-voor-de-biodiversiteit~bffd925f/",
+    "id": "het-nest-van-de-zeearenden-is-een-gigantisch-bouwwerk",
+    "title": "Het nest van de zeearenden is een gigantisch bouwwerk",
+    "url": "https://www.trouw.nl/duurzaamheid-economie/het-nest-van-de-zeearenden-is-een-gigantisch-bouwwerk~b6664e3e/",
     "source": "trouw",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
+    "category": "Dieren",
+    "summary": "Volgens Trouw maken zeearenden imposante nesten die ware gigantische bouwwerken vormen.",
+    "keywords": [
+      "zeearend",
+      "roofvogels",
+      "nestbouw",
+      "vogels"
+    ]
+  },
+  {
+    "id": "nederland-gooide-minder-groene-stroom-weg-aantal-uren-met",
+    "title": "Nederland gooide minder groene stroom weg; aantal uren met negatieve elektriciteitsprijzen daalt ook",
+    "url": "https://www.volkskrant.nl/economie/nederland-gooide-minder-groene-stroom-weg-aantal-uren-met-negatieve-elektriciteitsprijzen-daalt-ook~b9a940c5/",
+    "source": "volkskrant",
+    "date": "2026-12-29",
     "category": "Natuur & klimaat",
-    "summary": "Volgens Trouw worden overgebleven resten bier verwerkt tot zogeheten WagenGin. Dit circulaire initiatief biedt voordelen voor zowel agrarische ondernemers als de biodiversiteit.",
+    "summary": "Volgens de Volkskrant heeft Nederland afgelopen jaar minder duurzame elektriciteit verspild. Tegelijkertijd nam ook het aantal uren met negatieve stroomprijzen af.",
     "keywords": [
-      "WagenGin",
-      "bier",
-      "circulariteit",
-      "biodiversiteit"
+      "groene stroom",
+      "duurzame energie",
+      "stroomprijzen",
+      "elektriciteit"
     ]
   },
   {
-    "id": "oranje-international-esmee-brugts-beloond-met-nieuw-contract",
-    "title": "Oranje-international Esmee Brugts beloond met nieuw contract bij FC Barcelona",
-    "url": "https://www.ad.nl/voetbal/oranje-international-esmee-brugts-beloond-met-nieuw-contract-bij-fc-barcelona~ae3ea913/",
-    "source": "ad",
-    "date": "2026-12-28",
-    "category": "Sport",
-    "summary": "Esmee Brugts blijft langer verbonden aan FC Barcelona. De 23-jarige Nederlandse voetbalinternational heeft haar contract bij de Spaanse topclub verlengd tot medio 2030.",
-    "keywords": [
-      "Esmee Brugts",
-      "FC Barcelona",
-      "Oranje Leeuwinnen",
-      "vrouwenvoetbal"
-    ]
-  },
-  {
-    "id": "pathe-heeft-dankzij-avengers-en-dune-films-succesvolste-week-in",
-    "title": "Pathé heeft dankzij Avengers- en Dune-films succesvolste week in ruim tien jaar",
-    "url": "https://www.nu.nl/film/6421138/pathe-heeft-dankzij-avengers-en-dune-films-succesvolste-week-in-ruim-tien-jaar.html",
-    "source": "nu",
-    "date": "2026-12-28",
+    "id": "hoe-chris-de-jong-en-bart-kraamer-hun-eigenzinnige-literaire",
+    "title": "Hoe Chris de Jong en Bart Kraamer hun eigenzinnige literaire uitgeverij tot een spetterend succes maakten",
+    "url": "https://www.trouw.nl/cultuur-media/hoe-chris-de-jong-en-bart-kraamer-hun-eigenzinnige-literaire-uitgeverij-tot-een-spetterend-succes-maakten~b79df9c4/",
+    "source": "trouw",
+    "date": "2026-12-29",
     "category": "Samenleving",
-    "summary": "Bioscoopketen Pathé beleefde met 582.000 bezoekers in een week tijd de drukste periode in ruim tien jaar. De grote toeloop was vooral te danken aan de nieuwste films uit de reeksen Avengers en Dune.",
+    "summary": "Volgens Trouw zijn Chris de Jong en Bart Kraamer erin geslaagd om met een eigenzinnige literaire uitgeverij een opvallend succes neer te zetten.",
     "keywords": [
-      "Pathé",
-      "bioscopen",
-      "Avengers",
-      "Dune",
-      "bezoekersrecord"
+      "Chris de Jong",
+      "Bart Kraamer",
+      "literatuur",
+      "uitgeverij"
     ]
   },
   {
-    "id": "in-de-wereldwijde-energietransitie-bezit-mali-belangrijke",
-    "title": "In de wereldwijde energietransitie bezit Mali belangrijke troefkaarten",
-    "url": "https://nos.nl/artikel/2645575-in-de-wereldwijde-energietransitie-bezit-mali-belangrijke-troefkaarten",
+    "id": "nieuwe-eigenaren-van-risicohonden-moeten-straks-verplicht-op",
+    "title": "Nieuwe eigenaren van risicohonden moeten straks verplicht op cursus om bijtincidenten terug te dringen. ‘Een hond is geen Disney-dier’",
+    "url": "https://www.nrc.nl/nieuws/2026/12/29/eigenaren-van-risicohonden-moeten-straks-verplicht-op-cursus-om-bijtincidenten-terug-te-dringen-een-hond-is-geen-disney-dier-a4944582",
+    "source": "nrc",
+    "date": "2026-12-29",
+    "category": "Dieren",
+    "summary": "Vanaf 2028 worden nieuwe bezitters van risicohonden verplicht om een cursus te volgen om bijtincidenten terug te dringen. Welke rassen onder deze regeling gaan vallen, wordt begin 2027 bekendgemaakt.",
+    "keywords": [
+      "honden",
+      "huisdieren",
+      "bijtincidenten",
+      "hondencursus"
+    ]
+  },
+  {
+    "id": "oud-huisarts-alfons-olde-loohuis-blijft-strijden-voor",
+    "title": "Oud-huisarts Alfons Olde Loohuis blijft strijden voor hartverwarmende gewone zorg: ‘Het is geneeskunst, aandacht geven en luisteren’",
+    "url": "https://www.volkskrant.nl/wetenschap/oud-huisarts-alfons-olde-loohuis-blijft-strijden-voor-hartverwarmende-gewone-zorg-het-is-geneeskunst-aandacht-geven-en-luisteren~b72739e7/",
+    "source": "volkskrant",
+    "date": "2026-12-29",
+    "category": "Gezondheid & wetenschap",
+    "summary": "Voormalig huisarts Alfons Olde Loohuis zet zich volgens de Volkskrant onverminderd in voor persoonsgerichte zorg. Echte geneeskunst draait volgens hem vooral om oprechte aandacht en luisteren naar de patiënt.",
+    "keywords": [
+      "Alfons Olde Loohuis",
+      "huisartsenzorg",
+      "gezondheidszorg",
+      "geneeskunst"
+    ]
+  },
+  {
+    "id": "100-vallende-sterren-per-uur-te-zien-aan-het-begin-van-het",
+    "title": "100 vallende sterren per uur te zien aan het begin van het nieuwe jaar",
+    "url": "https://nos.nl/artikel/2645691-100-vallende-sterren-per-uur-te-zien-aan-het-begin-van-het-nieuwe-jaar",
     "source": "nos",
     "date": "2026-12-28",
-    "category": "Wereld",
-    "summary": "Mali en de rest van Afrika kunnen dankzij grote voorraden kritieke mineralen een sleutelrol vervullen in de wereldwijde energietransitie. Het continent herbergt naar schatting bijna een derde van deze strategische reserves.",
-    "keywords": [
-      "Mali",
-      "Afrika",
-      "energietransitie",
-      "mineralen"
-    ]
-  },
-  {
-    "id": "kustwacht-redt-op-beide-kerstdagen-belgen-uit-zeeuws",
-    "title": "Kustwacht redt op beide kerstdagen Belgen uit Zeeuws natuurgebied",
-    "url": "https://www.nu.nl/binnenland/6421111/kustwacht-redt-op-beide-kerstdagen-belgen-uit-zeeuws-natuurgebied.html",
-    "source": "nu",
-    "date": "2026-12-27",
-    "category": "Samenleving",
-    "summary": "De Kustwacht heeft op beide kerstdagen wandelaars gered uit het Verdronken Land van Saeftinghe. De groep was in het Zeeuwse natuurgebied verrast door het opkomende getij en ingesloten door het water.",
-    "keywords": [
-      "Kustwacht",
-      "Verdronken Land van Saeftinghe",
-      "Zeeland",
-      "reddingsactie"
-    ]
-  },
-  {
-    "id": "bij-dansevent-de-jukebox-gaan-ouderen-los-op-bad-bunny-en-de",
-    "title": "Bij dansevent De Jukebox gaan ouderen los op Bad Bunny en de Stones",
-    "url": "https://www.trouw.nl/binnenland/bij-dansevent-de-jukebox-gaan-ouderen-los-op-bad-bunny-en-de-stones~b1d7f247/",
-    "source": "trouw",
-    "date": "2026-12-27",
-    "category": "Samenleving",
-    "summary": "Volgens Trouw gaan senioren uitbundig dansen tijdens het evenement De Jukebox. De muzikale voorkeur van de oudere bezoekers varieert daarbij van The Rolling Stones tot Bad Bunny.",
-    "keywords": [
-      "De Jukebox",
-      "dansfeest",
-      "senioren",
-      "Bad Bunny",
-      "The Rolling Stones"
-    ]
-  },
-  {
-    "id": "het-brein-is-heel-dynamisch-dus-ondanks-wat-je-hebt-meegemaakt",
-    "title": "‘Het brein is heel dynamisch. Dus ondanks wat je hebt meegemaakt, ondanks je genetische bagage: er is ruimte voor verandering’",
-    "url": "https://www.nrc.nl/nieuws/2026/12/27/het-brein-is-heel-dynamisch-dus-ondanks-wat-je-hebt-meegemaakt-ondanks-je-genetische-bagage-er-is-ruimte-voor-verandering-a4942087",
-    "source": "nrc",
-    "date": "2026-12-27",
     "category": "Gezondheid & wetenschap",
-    "summary": "Neuroloog Steven Laureys legt in zijn boek Het flexibele brein uit dat de hersenen dynamisch zijn en zich kunnen aanpassen. Daarmee biedt de arts hoop op verandering, ongeacht iemands ervaringen of genetische aanleg.",
+    "summary": "Sterrenkijkers kunnen begin januari getuige zijn van een bijzonder hemelverschijnsel wanneer de meteorenzwerm Boötiden zijn piek beleeft. Volgens Weeronline kunnen er op de vroege ochtend tot wel honderd vallende sterren per uur te zien zijn.",
     "keywords": [
-      "Steven Laureys",
-      "Het flexibele brein",
-      "neurologie",
-      "hersenen"
+      "Boötiden",
+      "meteorenzwerm",
+      "vallende sterren",
+      "Weeronline",
+      "astronomie"
     ]
   },
   {
-    "id": "de-internationale-nachttrein-maakt-een-voorzichtige-comeback",
-    "title": "De internationale nachttrein maakt een voorzichtige comeback",
-    "url": "https://www.nrc.nl/nieuws/2026/12/27/de-internationale-nachttrein-maakt-een-voorzichtige-comeback-a4944290",
-    "source": "nrc",
-    "date": "2026-12-27",
+    "id": "wat-kan-de-groet-van-kleermaker-adel-ons-leren-over-goed",
+    "title": "Wat kan de groet van kleermaker Adel ons leren over goed buurtgenootschap?",
+    "url": "https://www.volkskrant.nl/cultuur-algemeen/wat-kan-de-groet-van-kleermaker-adel-ons-leren-over-goed-buurtgenootschap~b35f4f1b/",
+    "source": "volkskrant",
+    "date": "2026-12-28",
     "category": "Samenleving",
-    "summary": "De internationale nachttrein is bezig aan een voorzichtige heropleving in Europa. Nieuwe initiatieven van onder meer NS en European Sleeper blazen het reizen per slaaptrein nieuw leven in.",
+    "summary": "Volgens de Volkskrant toont de vriendelijke begroeting van een kleermaker hoe alledaagse attentheid kan bijdragen aan een warm buurtgevoel en goed nabuurschap.",
     "keywords": [
-      "nachttrein",
-      "European Sleeper",
-      "NS",
-      "treinreizen"
+      "nabuurschap",
+      "buurtgemeenschap",
+      "sociale cohesie",
+      "samenleven"
     ]
   }
 ];
