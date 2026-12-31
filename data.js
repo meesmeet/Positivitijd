@@ -2,14 +2,14 @@
  * Positivitijd — gecureerde data
  * ----------------------------------------------------------------------------
  * Dit bestand wordt automatisch bijgewerkt door scripts/update-news.mjs.
- * Laatste update: 30 december 2026.
+ * Laatste update: 31 december 2026.
  * Handmatig aanpassen kan ook; zie README.md.
  */
 
 window.NEWS_META = {
-  "updatedAt": "2026-12-30",
-  "updatedAtIso": "2026-12-30T12:11:06.727Z",
-  "articleCount": 10
+  "updatedAt": "2026-12-31",
+  "updatedAtIso": "2026-12-31T12:39:39.087Z",
+  "articleCount": 12
 };
 
 window.NEWS_SOURCES = [
@@ -66,155 +66,189 @@ window.NEWS_SOURCES = [
 
 window.NEWS_ARTICLES = [
   {
-    "id": "opnieuw-veel-minder-baby-s-met-rs-virus-in-het-ziekenhuis",
-    "title": "Opnieuw veel minder baby’s met RS-virus in het ziekenhuis, ‘gedenkwaardig in de kindergeneeskunde’",
-    "url": "https://www.volkskrant.nl/wetenschap/opnieuw-veel-minder-baby-s-met-rs-virus-in-het-ziekenhuis-gedenkwaardig-in-de-kindergeneeskunde~ba3830c5/",
-    "source": "volkskrant",
-    "date": "2026-12-30",
-    "category": "Gezondheid & wetenschap",
-    "summary": "Volgens de Volkskrant worden er opnieuw aanzienlijk minder baby’s met het RS-virus opgenomen in het ziekenhuis. Deskundigen omschrijven deze afname als een gedenkwaardige ontwikkeling binnen de kindergeneeskunde.",
+    "id": "mathieu-van-der-poel-verrast-vriend-en-vijand-en-doet",
+    "title": "Mathieu van der Poel verrast vriend en vijand en doet lastminute toch mee aan veldrit GP Sven Nys",
+    "url": "https://www.ad.nl/wielrennen/mathieu-van-der-poel-verrast-vriend-en-vijand-en-doet-lastminute-toch-mee-aan-veldrit-gp-sven-nys~a69d9d63e/",
+    "source": "ad",
+    "date": "2026-12-31",
+    "category": "Sport",
+    "summary": "Veldrijder Mathieu van der Poel verschijnt op nieuwjaarsdag verrassend alsnog aan de start van de GP Sven Nys. De organisatie van de Belgische manche maakte zijn deelname donderdag bekend.",
     "keywords": [
-      "RS-virus",
-      "kindergeneeskunde",
-      "baby's",
-      "ziekenhuisopnames"
+      "Mathieu van der Poel",
+      "veldrijden",
+      "GP Sven Nys",
+      "Baal",
+      "wielrennen"
     ]
   },
   {
-    "id": "europa-treedt-vanaf-vandaag-op-tegen-ontbossing-geen-bomen-om",
-    "title": "Europa treedt vanaf vandaag op tegen ontbossing: geen bomen om voor chocola",
-    "url": "https://nos.nl/artikel/2645868-europa-treedt-vanaf-vandaag-op-tegen-ontbossing-geen-bomen-om-voor-chocola",
+    "id": "johan-cruijff-verkozen-tot-beste-speler-ooit-in-zeventig-jaar",
+    "title": "Johan Cruijff verkozen tot beste speler ooit in zeventig jaar Eredivisie",
+    "url": "https://www.nu.nl/voetbal/6421447/johan-cruijff-verkozen-tot-beste-speler-ooit-in-zeventig-jaar-eredivisie.html",
+    "source": "nu",
+    "date": "2026-12-31",
+    "category": "Sport",
+    "summary": "Johan Cruijff is door de Eredivisie CV en sportzender ESPN uitgeroepen tot de beste speler in de zeventigjarige geschiedenis van de competitie. De in 2016 overleden legende won de officiële verkiezing.",
+    "keywords": [
+      "Johan Cruijff",
+      "Eredivisie",
+      "ESPN",
+      "voetbal",
+      "verkiezing"
+    ]
+  },
+  {
+    "id": "enkhuizer-almanak-gered-toch-nieuwe-editie-van-432-jaar-oude",
+    "title": "Enkhuizer Almanak gered: toch nieuwe editie van 432 jaar oude volksencyclopedie",
+    "url": "https://nos.nl/artikel/2645967-enkhuizer-almanak-gered-toch-nieuwe-editie-van-432-jaar-oude-volksencyclopedie",
     "source": "nos",
+    "date": "2026-12-31",
+    "category": "Samenleving",
+    "summary": "Twee journalisten hebben de 432 jaar oude Enkhuizer Almanak gered. Met veel handwerk zorgden zij ervoor dat het historische naslagwerkje alsnog in een nieuwe editie kon verschijnen.",
+    "keywords": [
+      "Enkhuizer Almanak",
+      "jaarboek",
+      "redding",
+      "journalisten"
+    ]
+  },
+  {
+    "id": "geestelijk-vader-nick-park-van-wallace-en-gromit-wordt-geridderd",
+    "title": "Geestelijk vader Nick Park van Wallace en Gromit wordt geridderd",
+    "url": "https://nos.nl/artikel/2645944-geestelijk-vader-nick-park-van-wallace-en-gromit-wordt-geridderd",
+    "source": "nos",
+    "date": "2026-12-31",
+    "category": "Samenleving",
+    "summary": "De Britse animator Nick Park, de bedenker van het beroemde animatieduo Wallace en Gromit, ontvangt een koninklijke onderscheiding van koning Charles ter gelegenheid van de New Year Honours.",
+    "keywords": [
+      "Nick Park",
+      "Wallace en Gromit",
+      "koning Charles",
+      "lintjesregen",
+      "animatie"
+    ]
+  },
+  {
+    "id": "hoe-een-slim-edelhert-tot-twee-keer-toe-wist-te-ontsnappen-aan",
+    "title": "Hoe een slim edelhert tot twee keer toe wist te ontsnappen aan de wolf",
+    "url": "https://www.trouw.nl/duurzaamheid-economie/hoe-een-slim-edelhert-tot-twee-keer-toe-wist-te-ontsnappen-aan-de-wolf~b42ee132/",
+    "source": "trouw",
+    "date": "2026-12-31",
+    "category": "Dieren",
+    "summary": "Volgens Trouw is een vindingrijk edelhert erin geslaagd om tot twee keer toe te ontsnappen aan een wolf.",
+    "keywords": [
+      "edelhert",
+      "wolf",
+      "ontsnapping",
+      "wildlife"
+    ]
+  },
+  {
+    "id": "duurzame-landbouw-met-de-natuur-als-voorbeeld-het-is-beter-en",
+    "title": "Duurzame landbouw met de natuur als voorbeeld: ‘Het is beter en geeft meer voldoening’",
+    "url": "https://www.trouw.nl/duurzaamheid-economie/duurzame-landbouw-met-de-natuur-als-voorbeeld-het-is-beter-en-geeft-meer-voldoening~bd9a076c/",
+    "source": "trouw",
     "date": "2026-12-30",
     "category": "Natuur & klimaat",
-    "summary": "De Europese Unie handhaaft vanaf vandaag een nieuwe wet om ontbossing wereldwijd tegen te gaan. Hierdoor mag de verkoop van grondstoffen zoals cacao, soja, hout en palmolie niet langer ten koste gaan van bossen.",
+    "summary": "Volgens Trouw biedt duurzame landbouw met de natuur als voorbeeld betere resultaten en levert deze werkwijze bovendien meer voldoening op.",
     "keywords": [
-      "ontbossing",
-      "EUDR",
-      "Europese wetgeving",
-      "bossen",
-      "cacao"
+      "duurzame landbouw",
+      "circulair",
+      "natuurbeheer",
+      "landbouw"
     ]
   },
   {
-    "id": "na-teambazen-kiezen-ook-collega-s-max-verstappen-tot-beste",
-    "title": "Na teambazen kiezen ook collega’s Max Verstappen tot beste Formule 1-coureur van het jaar",
-    "url": "https://www.ad.nl/formule-1/na-teambazen-kiezen-ook-collegas-max-verstappen-tot-beste-formule-1-coureur-van-het-jaar~a7defe27/",
-    "source": "ad",
+    "id": "wonen-in-de-tuin-van-je-ouders-vanaf-1-januari-wordt-dat",
+    "title": "Wonen in de tuin van je ouders, vanaf 1 januari wordt dat makkelijker",
+    "url": "https://nos.nl/artikel/2645917-wonen-in-de-tuin-van-je-ouders-vanaf-1-januari-wordt-dat-makkelijker",
+    "source": "nos",
     "date": "2026-12-30",
-    "category": "Sport",
-    "summary": "Formule 1-coureurs hebben Max Verstappen voor het zesde achtereenvolgende jaar aangewezen als de beste rijder van het seizoen. Hoewel de viervoudig wereldkampioen als tweede finishte in het kampioenschap, kreeg hij van zijn collega’s de meeste stemmen.",
+    "category": "Samenleving",
+    "summary": "Vanaf 1 januari mogen ouders onder voorwaarden vergunningsvrij een familiewoning op hun erf bouwen. Hierdoor wordt het voor volwassen kinderen gemakkelijker om in de achtertuin van hun ouders te gaan wonen.",
     "keywords": [
-      "Max Verstappen",
-      "Formule 1",
-      "coureur van het jaar"
+      "woningbouw",
+      "achtertuin",
+      "vergunningsvrij",
+      "familiewoning",
+      "huisvesting"
     ]
   },
   {
-    "id": "nieuwe-smaken-leiden-waarschijnlijk-tot-meer-verkochte",
-    "title": "Nieuwe smaken leiden waarschijnlijk tot meer verkochte oliebollen",
-    "url": "https://www.nu.nl/economie/6421321/nieuwe-smaken-leiden-waarschijnlijk-tot-meer-verkochte-oliebollen.html",
+    "id": "oekraiense-krijgsgevangene-vraagt-direct-na-vrijlating-vriendin",
+    "title": "Oekraïense krijgsgevangene vraagt direct na vrijlating vriendin ten huwelijk",
+    "url": "https://www.nu.nl/spanningen-oekraine/6421408/oekraiense-krijgsgevangene-vraagt-direct-na-vrijlating-vriendin-ten-huwelijk.html",
     "source": "nu",
     "date": "2026-12-30",
     "category": "Samenleving",
-    "summary": "Bakkers en supermarkten rekenen deze jaarwisseling op een hogere verkoop van oliebollen dan vorig jaar. Het toegenomen assortiment aan formaten en nieuwe smaken vormt de voornaamste reden voor de verwachte groei.",
+    "summary": "Na zijn vrijlating bij een gevangenenruil tussen Rusland en Oekraïne heeft de Oekraïense militair Valentyn Zubriychuk direct zijn vriendin ten huwelijk gevraagd. Hij zat ruim twee jaar vast.",
     "keywords": [
-      "oliebollen",
-      "jaarwisseling",
-      "bakkers",
-      "supermarkten"
+      "huwelijksaanzoek",
+      "krijgsgevangene",
+      "Valentyn Zubriychuk",
+      "Oekraïne"
     ]
   },
   {
-    "id": "na-drie-ruimtewandelingen-is-koeling-ruimtestation-iss-hersteld",
-    "title": "Na drie ruimtewandelingen is koeling ruimtestation ISS hersteld",
-    "url": "https://nos.nl/artikel/2645807-na-drie-ruimtewandelingen-is-koeling-ruimtestation-iss-hersteld",
-    "source": "nos",
-    "date": "2026-12-29",
-    "category": "Gezondheid & wetenschap",
-    "summary": "Twee astronauten hebben tijdens een ruimtewandeling van ruim zes uur het defecte koelsysteem van het internationale ruimtestation ISS gerepareerd. De ingreep volgde na een week van storingen aan een van de twee externe systemen die oververhitting voorkomen.",
-    "keywords": [
-      "ISS",
-      "ruimtestation",
-      "ruimtewandeling",
-      "astronauten",
-      "NASA"
-    ]
-  },
-  {
-    "id": "productie-van-hernieuwbare-energie-groeit-met-7-procent",
-    "title": "Productie van hernieuwbare energie groeit met 7 procent: windmolens staan minder vaak stil",
-    "url": "https://www.trouw.nl/duurzaamheid-economie/productie-van-hernieuwbare-energie-groeit-met-7-procent-windmolens-staan-minder-vaak-stil~bbaf0415/",
-    "source": "trouw",
-    "date": "2026-12-29",
-    "category": "Natuur & klimaat",
-    "summary": "Volgens Trouw is de productie van hernieuwbare energie met zeven procent toegenomen. Deze stijging hangt onder meer samen met windturbines die minder vaak stilstaan.",
-    "keywords": [
-      "hernieuwbare energie",
-      "windmolens",
-      "duurzaamheid",
-      "stroomproductie"
-    ]
-  },
-  {
-    "id": "onleesbaar-gewaande-teksten-uit-de-bibliotheek-van-ceasars",
-    "title": "Onleesbaar gewaande teksten uit de bibliotheek van Ceasars schoonvader worden langzaam gereconstrueerd",
-    "url": "https://www.trouw.nl/nieuws/onleesbaar-gewaande-teksten-uit-de-bibliotheek-van-ceasars-schoonvader-worden-langzaam-gereconstrueerd~bcd6f0a4/",
-    "source": "trouw",
-    "date": "2026-12-29",
-    "category": "Gezondheid & wetenschap",
-    "summary": "Volgens Trouw slagen onderzoekers er langzaam in om historische teksten uit de bibliotheek van Caesars schoonvader te ontcijferen. De beschadigde rollen werden voorheen als onleesbaar beschouwd.",
-    "keywords": [
-      "archeologie",
-      "geschiedenis",
-      "Julius Caesar",
-      "manuscripten"
-    ]
-  },
-  {
-    "id": "pauselijk-huishouden-verwelkomt-met-chowchowpup-max-een-nieuwe",
-    "title": "Pauselijk huishouden verwelkomt met chowchowpup Max een nieuwe huisgenoot",
-    "url": "https://nos.nl/artikel/2645794-pauselijk-huishouden-verwelkomt-met-chowchowpup-max-een-nieuwe-huisgenoot",
-    "source": "nos",
-    "date": "2026-12-29",
-    "category": "Dieren",
-    "summary": "Het Vaticaan heeft een nieuwe bewoner verwelkomd in de vorm van de zes maanden oude chowchow Max. De witte puppy werd door een anonieme gever geschonken aan paus Leo XIV.",
-    "keywords": [
-      "Vaticaan",
-      "paus Leo XIV",
-      "chowchow",
-      "Max",
-      "hond"
-    ]
-  },
-  {
-    "id": "mysterieuze-fluittoon-afkomstig-van-de-euromast-lijkt-na",
-    "title": "Mysterieuze fluittoon afkomstig van de Euromast lijkt na ingreep te zijn verdwenen",
-    "url": "https://www.nrc.nl/nieuws/2026/12/29/mysterieuze-fluittoon-afkomstig-van-de-euromast-lijkt-na-ingreep-te-zijn-verdwenen-a4944843",
-    "source": "nrc",
-    "date": "2026-12-29",
-    "category": "Samenleving",
-    "summary": "Een aanhoudende fluittoon die maandenlang te horen was rond de Rotterdamse Euromast, lijkt na een ingreep verdwenen. De milieudienst vermoedt dat het dichten van een goot het probleem heeft verholpen.",
-    "keywords": [
-      "Euromast",
-      "Rotterdam",
-      "milieudienst",
-      "geluidshinder"
-    ]
-  },
-  {
-    "id": "schaatsster-gioya-lancee-is-nu-echt-de-beste-allrounder-van",
-    "title": "Schaatsster Gioya Lancee is nu echt de beste allrounder van Nederland",
-    "url": "https://www.trouw.nl/sport/schaatsster-gioya-lancee-is-nu-echt-de-beste-allrounder-van-nederland~b14b3877/",
-    "source": "trouw",
-    "date": "2026-12-28",
+    "id": "wout-van-aert-en-lucinda-brand-domineren-in-modderige",
+    "title": "Wout van Aert en Lucinda Brand domineren in modderige veldritten Diegem",
+    "url": "https://www.nu.nl/wielrennen/6421399/wout-van-aert-en-lucinda-brand-domineren-in-modderige-veldritten-diegem.html",
+    "source": "nu",
+    "date": "2026-12-30",
     "category": "Sport",
-    "summary": "Volgens Trouw heeft schaatsster Gioya Lancee zich bewezen als de beste allroundster van Nederland.",
+    "summary": "Wout van Aert en Lucinda Brand hebben met overtuiging de modderige veldritten in het Belgische Diegem gewonnen. Bij de vrouwenwedstrijd bestond de gehele top vijf uit Nederlandse rensters.",
     "keywords": [
-      "Gioya Lancee",
-      "langebaanschaatsen",
-      "allround",
-      "Nederlands kampioenschap"
+      "Wout van Aert",
+      "Lucinda Brand",
+      "Diegem",
+      "veldrijden",
+      "wielrennen"
+    ]
+  },
+  {
+    "id": "de-gemeentebank-ligt-plat-dus-schieten-vrijwilligers-in",
+    "title": "De gemeentebank ligt plat, dus schieten vrijwilligers in Zevenaar de uitkering van buurtgenoten zelf maar voor",
+    "url": "https://www.trouw.nl/binnenland/de-gemeentebank-ligt-plat-dus-schieten-vrijwilligers-in-zevenaar-de-uitkering-van-buurtgenoten-zelf-maar-voor~b6d773402/",
+    "source": "trouw",
+    "date": "2026-12-30",
+    "category": "Samenleving",
+    "summary": "Volgens Trouw zijn vrijwilligers in Zevenaar te hulp geschoten door uitkeringen van buurtgenoten zelf voor te schieten nadat de systemen van de gemeentebank uitvielen.",
+    "keywords": [
+      "Zevenaar",
+      "vrijwilligers",
+      "burenhulp",
+      "gemeentebank",
+      "uitkering"
+    ]
+  },
+  {
+    "id": "het-komt-niet-vaak-voor-dat-een-ziekenhuis-helemaal-nieuw-wordt",
+    "title": "Het komt niet vaak voor dat een ziekenhuis helemaal nieuw wordt gebouwd. In Doetinchem gebeurt het wel",
+    "url": "https://www.trouw.nl/gezondheid/het-komt-niet-vaak-voor-dat-een-ziekenhuis-helemaal-nieuw-wordt-gebouwd-in-doetinchem-gebeurt-het-wel~b88cd9b9/",
+    "source": "trouw",
+    "date": "2026-12-30",
+    "category": "Gezondheid & wetenschap",
+    "summary": "Volgens Trouw wordt in Doetinchem een ziekenhuis helemaal nieuw gebouwd, een gebeurtenis die tegenwoordig zelden voorkomt.",
+    "keywords": [
+      "Doetinchem",
+      "ziekenhuis",
+      "nieuwbouw",
+      "zorg"
+    ]
+  },
+  {
+    "id": "hoe-komen-sterrenfoto-s-aan-die-prachtige-kleuren",
+    "title": "Hoe komen sterrenfoto’s aan die prachtige kleuren?",
+    "url": "https://www.nrc.nl/nieuws/2026/12/30/hoe-komen-sterrenfotos-aan-die-prachtige-kleuren-a4944366",
+    "source": "nrc",
+    "date": "2026-12-30",
+    "category": "Gezondheid & wetenschap",
+    "summary": "NRC legt uit dat de felle kleuren op foto's van sterrenstelsels geen toeval zijn, maar het gevolg van artistieke keuzes van de makers.",
+    "keywords": [
+      "astronomie",
+      "sterrenstelsels",
+      "ruimtefoto",
+      "fotografie"
     ]
   }
 ];
