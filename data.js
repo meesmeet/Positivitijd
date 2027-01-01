@@ -2,14 +2,14 @@
  * Positivitijd — gecureerde data
  * ----------------------------------------------------------------------------
  * Dit bestand wordt automatisch bijgewerkt door scripts/update-news.mjs.
- * Laatste update: 31 december 2026.
+ * Laatste update: 1 januari 2027.
  * Handmatig aanpassen kan ook; zie README.md.
  */
 
 window.NEWS_META = {
-  "updatedAt": "2026-12-31",
-  "updatedAtIso": "2026-12-31T12:39:39.087Z",
-  "articleCount": 12
+  "updatedAt": "2027-01-01",
+  "updatedAtIso": "2027-01-01T13:06:24.475Z",
+  "articleCount": 10
 };
 
 window.NEWS_SOURCES = [
@@ -66,189 +66,163 @@ window.NEWS_SOURCES = [
 
 window.NEWS_ARTICLES = [
   {
-    "id": "mathieu-van-der-poel-verrast-vriend-en-vijand-en-doet",
-    "title": "Mathieu van der Poel verrast vriend en vijand en doet lastminute toch mee aan veldrit GP Sven Nys",
-    "url": "https://www.ad.nl/wielrennen/mathieu-van-der-poel-verrast-vriend-en-vijand-en-doet-lastminute-toch-mee-aan-veldrit-gp-sven-nys~a69d9d63e/",
-    "source": "ad",
-    "date": "2026-12-31",
-    "category": "Sport",
-    "summary": "Veldrijder Mathieu van der Poel verschijnt op nieuwjaarsdag verrassend alsnog aan de start van de GP Sven Nys. De organisatie van de Belgische manche maakte zijn deelname donderdag bekend.",
-    "keywords": [
-      "Mathieu van der Poel",
-      "veldrijden",
-      "GP Sven Nys",
-      "Baal",
-      "wielrennen"
-    ]
-  },
-  {
-    "id": "johan-cruijff-verkozen-tot-beste-speler-ooit-in-zeventig-jaar",
-    "title": "Johan Cruijff verkozen tot beste speler ooit in zeventig jaar Eredivisie",
-    "url": "https://www.nu.nl/voetbal/6421447/johan-cruijff-verkozen-tot-beste-speler-ooit-in-zeventig-jaar-eredivisie.html",
-    "source": "nu",
-    "date": "2026-12-31",
-    "category": "Sport",
-    "summary": "Johan Cruijff is door de Eredivisie CV en sportzender ESPN uitgeroepen tot de beste speler in de zeventigjarige geschiedenis van de competitie. De in 2016 overleden legende won de officiële verkiezing.",
-    "keywords": [
-      "Johan Cruijff",
-      "Eredivisie",
-      "ESPN",
-      "voetbal",
-      "verkiezing"
-    ]
-  },
-  {
-    "id": "enkhuizer-almanak-gered-toch-nieuwe-editie-van-432-jaar-oude",
-    "title": "Enkhuizer Almanak gered: toch nieuwe editie van 432 jaar oude volksencyclopedie",
-    "url": "https://nos.nl/artikel/2645967-enkhuizer-almanak-gered-toch-nieuwe-editie-van-432-jaar-oude-volksencyclopedie",
-    "source": "nos",
-    "date": "2026-12-31",
-    "category": "Samenleving",
-    "summary": "Twee journalisten hebben de 432 jaar oude Enkhuizer Almanak gered. Met veel handwerk zorgden zij ervoor dat het historische naslagwerkje alsnog in een nieuwe editie kon verschijnen.",
-    "keywords": [
-      "Enkhuizer Almanak",
-      "jaarboek",
-      "redding",
-      "journalisten"
-    ]
-  },
-  {
-    "id": "geestelijk-vader-nick-park-van-wallace-en-gromit-wordt-geridderd",
-    "title": "Geestelijk vader Nick Park van Wallace en Gromit wordt geridderd",
-    "url": "https://nos.nl/artikel/2645944-geestelijk-vader-nick-park-van-wallace-en-gromit-wordt-geridderd",
-    "source": "nos",
-    "date": "2026-12-31",
-    "category": "Samenleving",
-    "summary": "De Britse animator Nick Park, de bedenker van het beroemde animatieduo Wallace en Gromit, ontvangt een koninklijke onderscheiding van koning Charles ter gelegenheid van de New Year Honours.",
-    "keywords": [
-      "Nick Park",
-      "Wallace en Gromit",
-      "koning Charles",
-      "lintjesregen",
-      "animatie"
-    ]
-  },
-  {
-    "id": "hoe-een-slim-edelhert-tot-twee-keer-toe-wist-te-ontsnappen-aan",
-    "title": "Hoe een slim edelhert tot twee keer toe wist te ontsnappen aan de wolf",
-    "url": "https://www.trouw.nl/duurzaamheid-economie/hoe-een-slim-edelhert-tot-twee-keer-toe-wist-te-ontsnappen-aan-de-wolf~b42ee132/",
-    "source": "trouw",
-    "date": "2026-12-31",
-    "category": "Dieren",
-    "summary": "Volgens Trouw is een vindingrijk edelhert erin geslaagd om tot twee keer toe te ontsnappen aan een wolf.",
-    "keywords": [
-      "edelhert",
-      "wolf",
-      "ontsnapping",
-      "wildlife"
-    ]
-  },
-  {
-    "id": "duurzame-landbouw-met-de-natuur-als-voorbeeld-het-is-beter-en",
-    "title": "Duurzame landbouw met de natuur als voorbeeld: ‘Het is beter en geeft meer voldoening’",
-    "url": "https://www.trouw.nl/duurzaamheid-economie/duurzame-landbouw-met-de-natuur-als-voorbeeld-het-is-beter-en-geeft-meer-voldoening~bd9a076c/",
-    "source": "trouw",
-    "date": "2026-12-30",
+    "id": "rivm-fors-minder-luchtvervuiling-tijdens-jaarwisseling",
+    "title": "RIVM: fors minder luchtvervuiling tijdens jaarwisseling",
+    "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673548/rivm-fijnstof-minder-lichtvervuiling",
+    "source": "rtlnieuws",
+    "date": "2027-01-01",
     "category": "Natuur & klimaat",
-    "summary": "Volgens Trouw biedt duurzame landbouw met de natuur als voorbeeld betere resultaten en levert deze werkwijze bovendien meer voldoening op.",
+    "summary": "Volgens het RIVM was de luchtkwaliteit tijdens de jaarwisseling aanzienlijk minder slecht dan in eerdere jaren. Ondanks plaatselijke pieken door vuurwerk werd een opvallend lage hoeveelheid fijnstof gemeten.",
     "keywords": [
-      "duurzame landbouw",
-      "circulair",
-      "natuurbeheer",
-      "landbouw"
+      "RIVM",
+      "luchtkwaliteit",
+      "jaarwisseling",
+      "fijnstof",
+      "vuurwerk"
     ]
   },
   {
-    "id": "wonen-in-de-tuin-van-je-ouders-vanaf-1-januari-wordt-dat",
-    "title": "Wonen in de tuin van je ouders, vanaf 1 januari wordt dat makkelijker",
-    "url": "https://nos.nl/artikel/2645917-wonen-in-de-tuin-van-je-ouders-vanaf-1-januari-wordt-dat-makkelijker",
+    "id": "britten-die-na-2008-zijn-geboren-mogen-geen-sigaretten-meer",
+    "title": "Britten die na 2008 zijn geboren mogen geen sigaretten meer kopen",
+    "url": "https://www.nu.nl/economie/6421540/britten-die-na-2008-zijn-geboren-mogen-geen-sigaretten-meer-kopen.html",
+    "source": "nu",
+    "date": "2027-01-01",
+    "category": "Gezondheid & wetenschap",
+    "summary": "In het Verenigd Koninkrijk mogen jongeren die na 2008 zijn geboren voortaan geen sigaretten meer kopen. Dit verbod is ingevoerd om te voorkomen dat nieuwe generaties verslaafd raken aan roken.",
+    "keywords": [
+      "Verenigd Koninkrijk",
+      "rookverbod",
+      "sigaretten",
+      "tabak",
+      "volksgezondheid"
+    ]
+  },
+  {
+    "id": "dit-is-de-man-achter-schaatssucces-van-nederland-op-de-spelen",
+    "title": "Dit is de man achter schaatssucces van Nederland op de Spelen: ‘Mooi dat Jutta Leerdam tijd nam om mij te bedanken’",
+    "url": "https://www.ad.nl/schaatsen/dit-is-de-man-achter-schaatssucces-van-nederland-op-de-spelen-mooi-dat-jutta-leerdam-tijd-nam-om-mij-te-bedanken~a96f9038/",
+    "source": "ad",
+    "date": "2027-01-01",
+    "category": "Sport",
+    "summary": "Wetenschapper Sander van Ginkel levert met data en analyses een belangrijke bijdrage aan de prestaties van de Nederlandse schaatstop. Onder meer Jutta Leerdam werd met zijn inzichten ondersteund bij het behalen van olympisch succes.",
+    "keywords": [
+      "schaatsen",
+      "Sander van Ginkel",
+      "Olympische Spelen",
+      "data-analyse",
+      "Jutta Leerdam"
+    ]
+  },
+  {
+    "id": "jongetje-na-dagen-gered-uit-sneeuw-na-lawine-in-indiaas-dorp",
+    "title": "Jongetje na dagen gered uit sneeuw na lawine in Indiaas dorp Kashmir",
+    "url": "https://nos.nl/artikel/2646072-jongetje-na-dagen-gered-uit-sneeuw-na-lawine-in-indiaas-dorp-kashmir",
+    "source": "nos",
+    "date": "2027-01-01",
+    "category": "Wereld",
+    "summary": "In de Indiase Gurez-vallei in Kashmir is een jongetje van zes of zeven jaar levend uit de sneeuw gered. Hij zat na een lawine meerdere dagen vast onder het sneeuwdek.",
+    "keywords": [
+      "Kashmir",
+      "lawine",
+      "reddingsactie",
+      "India",
+      "Gurez-vallei"
+    ]
+  },
+  {
+    "id": "hoofdprijs-staatsloterij-van-30-miljoen-euro-gevallen-in-delft",
+    "title": "Hoofdprijs Staatsloterij van 30 miljoen euro gevallen in Delft en Utrecht",
+    "url": "https://www.nu.nl/jaarwisseling/6421449/hoofdprijs-staatsloterij-van-30-miljoen-euro-gevallen-in-delft-en-utrecht.html",
+    "source": "nu",
+    "date": "2027-01-01",
+    "category": "Samenleving",
+    "summary": "De belastingvrije hoofdprijs van dertig miljoen euro in de Oudejaarstrekking van de Staatsloterij is gevallen in Utrecht en Delft. De twee winnaars kochten elk een half lot en ontvangen ieder vijftien miljoen euro.",
+    "keywords": [
+      "Staatsloterij",
+      "Oudejaarstrekking",
+      "Utrecht",
+      "Delft",
+      "hoofdprijs"
+    ]
+  },
+  {
+    "id": "na-de-nieuwjaarsbrand-wordt-de-vondelkerk-binnenkort",
+    "title": "Na de nieuwjaarsbrand wordt de Vondelkerk binnenkort gerenoveerd: ‘We gaan het zeker niet oppimpen’",
+    "url": "https://www.volkskrant.nl/binnenland/na-de-nieuwjaarsbrand-wordt-de-vondelkerk-binnenkort-gerenoveerd-we-gaan-het-zeker-niet-oppimpen~b552cc58/",
+    "source": "volkskrant",
+    "date": "2026-12-31",
+    "category": "Samenleving",
+    "summary": "Volgens de Volkskrant wordt de Vondelkerk binnenkort gerenoveerd na een eerdere brand. De organisatie kiest daarbij voor herstel met behoud van het monumentale karakter.",
+    "keywords": [
+      "Vondelkerk",
+      "renovatie",
+      "erfgoed",
+      "herstel",
+      "monument"
+    ]
+  },
+  {
+    "id": "neemt-ai-het-werk-van-wetenschappers-over-zo-houden-zij-zich",
+    "title": "Neemt AI het werk van wetenschappers over? Zo houden zij zich staande in deze storm",
+    "url": "https://www.nrc.nl/nieuws/2026/12/31/neemt-ai-het-werk-van-wetenschappers-over-zo-houden-zij-zich-staande-in-deze-storm-a4941721",
+    "source": "nrc",
+    "date": "2026-12-31",
+    "category": "Gezondheid & wetenschap",
+    "summary": "Onderzoekers bekijken hoe kunstmatige intelligentie hun vakgebied kan versterken zonder de mens overbodig te maken. Volgens wetenschappers in NRC ontstaat er juist een veelbelovende samenwerking tussen onderzoeker en technologie.",
+    "keywords": [
+      "kunstmatige intelligentie",
+      "wetenschap",
+      "technologie",
+      "onderzoekers",
+      "innovatie"
+    ]
+  },
+  {
+    "id": "jeugdloon-omhoog-vliegtaks-voor-verre-reizen-en-telefoons",
+    "title": "Jeugdloon omhoog, vliegtaks voor verre reizen en telefoons verbannen uit school: dit verandert er op 1 januari",
+    "url": "https://www.trouw.nl/binnenland/jeugdloon-omhoog-vliegtaks-voor-verre-reizen-en-telefoons-verbannen-uit-school-dit-verandert-er-op-1-januari~be7cb455/",
+    "source": "trouw",
+    "date": "2026-12-30",
+    "category": "Samenleving",
+    "summary": "Volgens Trouw treden op 1 januari diverse nieuwe regels in werking. Zo gaat het jeugdloon omhoog, geldt er een vliegtaks voor verre reizen en worden telefoons uit schoolklassen geweerd.",
+    "keywords": [
+      "jeugdloon",
+      "onderwijs",
+      "vliegtaks",
+      "telefoonverbod",
+      "wetgeving"
+    ]
+  },
+  {
+    "id": "de-euro-is-25-jaar-stormen-doorstaan-maar-nieuwe-uitdagingen-in",
+    "title": "De euro is 25 jaar: stormen doorstaan, maar nieuwe uitdagingen in zicht",
+    "url": "https://nos.nl/artikel/2645913-de-euro-is-25-jaar-stormen-doorstaan-maar-nieuwe-uitdagingen-in-zicht",
     "source": "nos",
     "date": "2026-12-30",
     "category": "Samenleving",
-    "summary": "Vanaf 1 januari mogen ouders onder voorwaarden vergunningsvrij een familiewoning op hun erf bouwen. Hierdoor wordt het voor volwassen kinderen gemakkelijker om in de achtertuin van hun ouders te gaan wonen.",
+    "summary": "De euro viert haar 25-jarig bestaan sinds toenmalig minister Gerrit Zalm in Maastricht als een van de eersten eurobiljetten pinde. De munt heeft sindsdien zware periodes doorstaan en blijft het centrale Europese betaalmiddel.",
     "keywords": [
-      "woningbouw",
-      "achtertuin",
-      "vergunningsvrij",
-      "familiewoning",
-      "huisvesting"
+      "euro",
+      "jubileum",
+      "Europese Unie",
+      "Gerrit Zalm",
+      "munteenheid"
     ]
   },
   {
-    "id": "oekraiense-krijgsgevangene-vraagt-direct-na-vrijlating-vriendin",
-    "title": "Oekraïense krijgsgevangene vraagt direct na vrijlating vriendin ten huwelijk",
-    "url": "https://www.nu.nl/spanningen-oekraine/6421408/oekraiense-krijgsgevangene-vraagt-direct-na-vrijlating-vriendin-ten-huwelijk.html",
-    "source": "nu",
+    "id": "moederbedrijf-snapchat-schikt-voor-honderden-miljoenen-en-past",
+    "title": "Moederbedrijf Snapchat schikt voor honderden miljoenen en past app aan voor minderjarigen",
+    "url": "https://nos.nl/artikel/2645912-moederbedrijf-snapchat-schikt-voor-honderden-miljoenen-en-past-app-aan-voor-minderjarigen",
+    "source": "nos",
     "date": "2026-12-30",
-    "category": "Samenleving",
-    "summary": "Na zijn vrijlating bij een gevangenenruil tussen Rusland en Oekraïne heeft de Oekraïense militair Valentyn Zubriychuk direct zijn vriendin ten huwelijk gevraagd. Hij zat ruim twee jaar vast.",
+    "category": "Wereld",
+    "summary": "Moederbedrijf Snap heeft een schikking van minstens 350 miljoen dollar getroffen met tientallen Amerikaanse staten. Daarnaast belooft het bedrijf de app Snapchat veiliger in te richten voor minderjarige gebruikers.",
     "keywords": [
-      "huwelijksaanzoek",
-      "krijgsgevangene",
-      "Valentyn Zubriychuk",
-      "Oekraïne"
-    ]
-  },
-  {
-    "id": "wout-van-aert-en-lucinda-brand-domineren-in-modderige",
-    "title": "Wout van Aert en Lucinda Brand domineren in modderige veldritten Diegem",
-    "url": "https://www.nu.nl/wielrennen/6421399/wout-van-aert-en-lucinda-brand-domineren-in-modderige-veldritten-diegem.html",
-    "source": "nu",
-    "date": "2026-12-30",
-    "category": "Sport",
-    "summary": "Wout van Aert en Lucinda Brand hebben met overtuiging de modderige veldritten in het Belgische Diegem gewonnen. Bij de vrouwenwedstrijd bestond de gehele top vijf uit Nederlandse rensters.",
-    "keywords": [
-      "Wout van Aert",
-      "Lucinda Brand",
-      "Diegem",
-      "veldrijden",
-      "wielrennen"
-    ]
-  },
-  {
-    "id": "de-gemeentebank-ligt-plat-dus-schieten-vrijwilligers-in",
-    "title": "De gemeentebank ligt plat, dus schieten vrijwilligers in Zevenaar de uitkering van buurtgenoten zelf maar voor",
-    "url": "https://www.trouw.nl/binnenland/de-gemeentebank-ligt-plat-dus-schieten-vrijwilligers-in-zevenaar-de-uitkering-van-buurtgenoten-zelf-maar-voor~b6d773402/",
-    "source": "trouw",
-    "date": "2026-12-30",
-    "category": "Samenleving",
-    "summary": "Volgens Trouw zijn vrijwilligers in Zevenaar te hulp geschoten door uitkeringen van buurtgenoten zelf voor te schieten nadat de systemen van de gemeentebank uitvielen.",
-    "keywords": [
-      "Zevenaar",
-      "vrijwilligers",
-      "burenhulp",
-      "gemeentebank",
-      "uitkering"
-    ]
-  },
-  {
-    "id": "het-komt-niet-vaak-voor-dat-een-ziekenhuis-helemaal-nieuw-wordt",
-    "title": "Het komt niet vaak voor dat een ziekenhuis helemaal nieuw wordt gebouwd. In Doetinchem gebeurt het wel",
-    "url": "https://www.trouw.nl/gezondheid/het-komt-niet-vaak-voor-dat-een-ziekenhuis-helemaal-nieuw-wordt-gebouwd-in-doetinchem-gebeurt-het-wel~b88cd9b9/",
-    "source": "trouw",
-    "date": "2026-12-30",
-    "category": "Gezondheid & wetenschap",
-    "summary": "Volgens Trouw wordt in Doetinchem een ziekenhuis helemaal nieuw gebouwd, een gebeurtenis die tegenwoordig zelden voorkomt.",
-    "keywords": [
-      "Doetinchem",
-      "ziekenhuis",
-      "nieuwbouw",
-      "zorg"
-    ]
-  },
-  {
-    "id": "hoe-komen-sterrenfoto-s-aan-die-prachtige-kleuren",
-    "title": "Hoe komen sterrenfoto’s aan die prachtige kleuren?",
-    "url": "https://www.nrc.nl/nieuws/2026/12/30/hoe-komen-sterrenfotos-aan-die-prachtige-kleuren-a4944366",
-    "source": "nrc",
-    "date": "2026-12-30",
-    "category": "Gezondheid & wetenschap",
-    "summary": "NRC legt uit dat de felle kleuren op foto's van sterrenstelsels geen toeval zijn, maar het gevolg van artistieke keuzes van de makers.",
-    "keywords": [
-      "astronomie",
-      "sterrenstelsels",
-      "ruimtefoto",
-      "fotografie"
+      "Snapchat",
+      "Snap",
+      "sociale media",
+      "minderjarigen",
+      "Verenigde Staten"
     ]
   }
 ];
